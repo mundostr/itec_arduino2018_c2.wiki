@@ -1,6 +1,8 @@
 # **FUNDACION INSTITUTO TECNOLOGICO RAFAELA**
 ## **Taller Arduino Adultos 2018**
 
+### **El Instituto tecnológico Rafaela, les da la bienvenida a su ciclo de talleres de prototipado en Arduino, agradeciendo su confianza y esperando que los mismos les resulten de utilidad en futuros proyectos.**
+
 ### El mundo Arduino
 
 ![Arduino Uno](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000066_featured_4.jpg)
