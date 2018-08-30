@@ -1,8 +1,10 @@
 # **FUNDACION INSTITUTO TECNOLOGICO RAFAELA**
 ## **Taller Arduino Adultos 2018**
 
-### Ingresando al mundo Arduino
+### El mundo Arduino
 
 ![Arduino Uno](https://store-cdn.arduino.cc/usa/catalog/product/cache/1/image/520x330/604a3538c15e081937dbfbd20aa60aad/a/0/a000066_featured_4.jpg)
 
-Comenzando desde cero
+Comenzando desde cero -y como no podía ser de otra manera- utilizando como primer imagen al hiper conocido Arduino Uno, vamos a introducirnos en este fantástico mundo.
+
+**Arduino es una plataforma de código abierto (open-source) orientada al desarrollo de proyectos con microcontroladores**. Por qué es tan popular?, bien, por un lado indudablemente, el hecho de ser open-source es fundamental; por otro, tanto en lo referente al hardware como al software asociado, ha simplificado considerablemente el proceso de programación y carga de código, expandiendo el horizonte de uso de microcontroladores a una enorme cantidad de entusiastas y profesionales sin una formación netamente electrónica.
