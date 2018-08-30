@@ -18,3 +18,7 @@ Los [microcontroladores](https://es.wikipedia.org/wiki/Microcontrolador) (MCUs) 
 ### Entendiendo la estructura de funcionamiento
 
 ![Imagen original de aprendiendoarduino.files.wordpress.com](https://aprendiendoarduino.files.wordpress.com/2017/08/componetes-uno.jpg)
+
+La gran comodidad de uso de modelos como el clásico Arduino Uno, se basa en la posibilidad de disponer en una única placa, de los distintos elementos necesarios tanto para programar como para probar diferentes códigos en un microcontrolador (más específicamente el [Atmega328P](https://es.wikipedia.org/wiki/Atmega328) en el caso del Uno), teniendo además una conectividad directa vía USB, y la opción de escribir código de manera práctica a través de un IDE gratuito y sencillo, tal cual el caso del [Arduino IDE oficial](https://www.arduino.cc/en/Main/Software).
+
+Una placa de desarrollo Arduino, integra el microcontrolador con elementos como controlador USB, cristal externo de oscilación, regulador de voltaje, entrada para alimentación externa, botón de reset, capacitores, resistencias, diodos, leds y bahías de extensión para los pines del MCU. Información detallada sobre este tema puede encontrarse en la página de Aprendiendo Arduino: [https://aprendiendoarduino.wordpress.com/2017/08/11/hw-arduino-a-fondo-2/](https://aprendiendoarduino.wordpress.com/2017/08/11/hw-arduino-a-fondo-2/).
