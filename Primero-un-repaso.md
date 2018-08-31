@@ -33,4 +33,4 @@ Mayores detalles sobre límites de corriente en Arduino:
 
 Conexiones en serie y en paralelo
 
-<img src="http://www.mundostreaming.tv/itec/arduino/imgs/con_serie.gif" width="120">
+<img src="http://www.mundostreaming.tv/itec/arduino/imgs/con_serie.gif" width="200">
