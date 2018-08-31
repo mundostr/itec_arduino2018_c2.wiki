@@ -1,9 +1,7 @@
 <h1><b>FUNDACION INSTITUTO TECNOLOGICO RAFAELA</b></h1>
 <h2><b>Taller Arduino Adultos 2018</b></h2>
 
-<h3>Repaso de fundamentos eléctricos</h3>
-
-Recordemos algunos fundamentos básicos:
+<h3>Fundamentos</h3>
 
 <b>Corriente eléctrica</b>: movimiento de cargas eléctricas desde un generador o fuente hacia un componente destino, a través de un circuito conductor. Para originar este movimiento, es necesario que en la fuente se produzca una fuerza electromotriz que cree una diferencia de potencial entre los terminales.
 
