@@ -13,8 +13,7 @@ Recordemos algunos fundamentos básicos:
 
 <b>Resistencia</b>: es la dificultad que ofrece el conductor al paso de la corriente eléctrica, medida en ohmios (R, Ω).
 
-### [Ley de Ohm](https://tuelectronica.es/que-es-la-ley-de-ohm-y-como-se-aplica/)
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Ley_de_ohm_-_Organigrama.jpg/250px-Ley_de_ohm_-_Organigrama.jpg)
+<h3><a href="https://tuelectronica.es/que-es-la-ley-de-ohm-y-como-se-aplica/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Ley_de_ohm_-_Organigrama.jpg/250px-Ley_de_ohm_-_Organigrama.jpg"></a></h3>
 
 Ley fundamental de los circuitos eléctricos, que postula las relaciones existentes entre la diferencia de potencial aplicada (V), la intensidad de corriente circulante (I) y la resistencia (R) de un circuito. Establece que:
 
