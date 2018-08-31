@@ -1,17 +1,17 @@
-# **FUNDACION INSTITUTO TECNOLOGICO RAFAELA**
-## **Taller Arduino Adultos 2018**
+<h1><b>FUNDACION INSTITUTO TECNOLOGICO RAFAELA</b></h1>
+<h2><b>Taller Arduino Adultos 2018</b></h2>
 
-### **Repaso de fundamentos eléctricos**
+<h3>Repaso de fundamentos eléctricos</h3>
 
 Recordemos algunos fundamentos básicos:
 
-**Corriente eléctrica**: movimiento de cargas eléctricas desde un generador o fuente hacia un componente destino, a través de un circuito conductor. Para originar este movimiento, es necesario que en la fuente se produzca una fuerza electromotriz que cree una diferencia de potencial entre los terminales.
+<b>Corriente eléctrica</b>: movimiento de cargas eléctricas desde un generador o fuente hacia un componente destino, a través de un circuito conductor. Para originar este movimiento, es necesario que en la fuente se produzca una fuerza electromotriz que cree una diferencia de potencial entre los terminales.
 
-**Voltaje**: es la diferencia de potencial o tensión, medida en voltios (V).
+<b>Voltaje</b>: es la diferencia de potencial o tensión, medida en voltios (V).
 
-**Intensidad**: es el volumen de electricidad que circula en un conductor por unidad de tiempo, medida en amperes (A).
+<b>Intensidad</b>: es el volumen de electricidad que circula en un conductor por unidad de tiempo, medida en amperes (A).
 
-**Resistencia**: es la dificultad que ofrece el conductor al paso de la corriente eléctrica, medida en ohmios (R, Ω).
+<b>Resistencia</b>: es la dificultad que ofrece el conductor al paso de la corriente eléctrica, medida en ohmios (R, Ω).
 
 ### [Ley de Ohm](https://tuelectronica.es/que-es-la-ley-de-ohm-y-como-se-aplica/)
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Ley_de_ohm_-_Organigrama.jpg/250px-Ley_de_ohm_-_Organigrama.jpg)
