@@ -1,8 +1,30 @@
 ### **Repaso de fundamentos eléctricos**
 
+Recordemos algunos fundamentos básicos:
+
+**Corriente eléctrica**: movimiento de cargas eléctricas desde un generador o fuente hacia un componente destino, a través de un circuito conductor. Para originar este movimiento, es necesario que en la fuente se produzca una fuerza electromotriz que cree una diferencia de potencial entre los terminales.
+
+**Voltaje**: es la diferencia de potencial o tensión, medida en voltios (V).
+
+**Intensidad**: es el volumen de electricidad que circula en un conductor por unidad de tiempo, medida en amperes (A).
+
+**Resistencia**: es la dificultad que ofrece el conductor al paso de la corriente eléctrica, medida en ohmios (R, Ω).
+
+### Ley de Ohm
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Ley_de_ohm_-_Organigrama.jpg/250px-Ley_de_ohm_-_Organigrama.jpg)
+
+ley fundamental de los circuitos eléctricos, que postula las relaciones existentes entre la diferencia de potencial aplicada (V), la intensidad de corriente circulante (I) y la resistencia (R) de un circuito. Establece que:
+
+**la intensidad de corriente (I) que atraviesa un circuito, es directamente proporcional al voltaje (V) aplicado, e inversamente proporcional a la resistencia (R) del mismo**
+
+Con esta expresión, podremos fácilmente calcular cualquier magnitud a partir de las 2 restantes, manteniendo una condición de equilibrio en el circuito.
+
+### **Microcontroladores**
+
 La electrónica de **microcontroladores**, opera con circuitos de **corriente continua**, siendo los **voltajes habituales 3.3 y 5V**. Es esencial tener siempre presente la polaridad para evitar conexiones inadecuadas, como así también los límites de voltaje y amperaje que tolera el micro y los distintos elementos que estaremos utilizando, para evitar sobrecargas, mal funcionamiento y voladuras de componentes.
 
 Un **microcontrolador**, como se mencionó, trabaja con valores de **alimentación de 3.3 o 5V, con la posibilidad de manejar niveles reducidos de mAh por pin (normalmente de 20, 30 o 40 mAh máximo**), por lo cual siempre es **FUNDAMENTAL verificar ambas cosas antes de comenzar a trabajar**, tanto el voltaje de operación como el límite de amperaje que puede tolerar cada pin y el conjunto.
 
-Mayores detalles sobre límites de corriente en Arduino, en la página oficial:
+Mayores detalles sobre límites de corriente en Arduino:
 [https://playground.arduino.cc/Main/ArduinoPinCurrentLimitations](https://playground.arduino.cc/Main/ArduinoPinCurrentLimitations)
+
