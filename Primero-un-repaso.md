@@ -31,3 +31,7 @@ Un **microcontrolador**, como se mencionó, trabaja con valores de **alimentaci�
 Mayores detalles sobre límites de corriente en Arduino:
 [https://playground.arduino.cc/Main/ArduinoPinCurrentLimitations](https://playground.arduino.cc/Main/ArduinoPinCurrentLimitations)
 
+Conexiones en serie y en paralelo
+
+![](http://www.mundostreaming.tv/itec/imgs/con_serie.gif)
+
