@@ -42,3 +42,17 @@ En los siguientes enlaces se puede obtener información más detallada:
 <a href="http://radiocontrol.es/modules.php?name=Content&pa=showpage&pid=68">http://radiocontrol.es/modules.php?name=Content&pa=showpage&pid=68</a>
 
 <a href="https://www.youtube.com/watch?v=F3_OeVjKHr0">https://www.youtube.com/watch?v=F3_OeVjKHr0</a>
+
+***
+
+<img src="https://www.circuitspecialists.com/content/104521/sh-813a-0.jpg" width="300">
+
+<b>Soldador de punta</b>: sin dudas un componente accesible e imprescindible para el taller. Hay una enorme variedad de modelos en el mercado, cualquiera con una potencia de 30 o 40W será más que suficiente para nuestros proyectos. Las puntas de soldadura son un tema aparte, aquí es importante elegir correctamente tanto el tamaño como el tipo de punta, según el trabajo a realizar. Por lo general, las puntas cerámicas, si bien son algo más caras, resultan eternas si no sufren golpes, se limpian con mayor facilidad y no se degradan como las metálicas.
+
+El complemento ideal, por supuesto, es un buen estaño de electrónica, el cual normalmente se vende en rollos de alambre fino con alma de resina (decapante), en proporción 60/40 (estaño/plomo). Un estaño de calidad, con soldador de punta limpia a temperatura correcta, son los puntos esenciales para una soldadura efectiva.
+
+***
+
+<img src="https://www.didacticaselectronicas.com/images/stories/virtuemart/product/SM-878AD.jpg" width="300">
+
+<b>Estación de soldadura</b>: nuevamente, una herramienta no tan económica para los comienzos, pero definitivamente muy útil para trabajos de calidad, especialmente cuando necesitamos manejar tamaños pequeños, con componentes delicados de superficie. El soldador de punta común, si bien es muy versátil, por supuesto
