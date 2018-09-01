@@ -68,6 +68,7 @@ void setup() {
 void loop() {
   digitalWrite(PIN_LED, HIGH);
   delay(1000);
+
   digitalWrite(PIN_LED, LOW);
   delay(1000);
 }
@@ -90,6 +91,38 @@ Tenemos nuestro código listo, cómo lo cargamos a la placa?:
 
 * <b>Programa -> Subir (CTRL + U)</b>: este comando incluye los pasos de la opción Verificar/Compilar, y si todo es validado, carga finalmente el código binario en el microcontrolador de nuestra placa, tras ello el Arduino reiniciará y comenzará automáticamente a ejecutar dicho código.
 
-Si hemos seguido los pasos correctamente, tras elegir Programa -> Subir, veremos en la consola de la zona inferior de pantalla, cómo se ejecuta una secuencia de comandos de verificación, enlace y compilación, para subir en última instancia el código final al Arduino, dándonos el mensaje <i>Subido</i> tras completar, con la indicación del espacio utilizado en el micro y demás detalles.
+Si hemos seguido los pasos correctamente, tras elegir <i>Programa -> Subir</i>, veremos en la consola de la zona inferior de pantalla, cómo se ejecuta una secuencia de comandos de verificación, enlace y compilación, para subir en última instancia el código final al Arduino, dándonos el mensaje <i>Subido</i> tras completar, con la indicación del espacio utilizado en el micro y demás detalles.
 
 Tendremos que habituarnos a prestar atención a esta consola inferior, aquí el IDE nos detallará también los problemas en caso de encontrar errores de sintaxis, conexión y otros.
+
+<b>Nuestro primer código Arduino se encuentra cargado en el micro y funcionando!</b>, el Led integrado en la placa (identificado con la letra L), debe parpadear indefinidamente, encendido durante 1 segundo, apagado durante 1 segundo.
+
+<p>&nbsp;</p>
+
+<b>Variables</b>
+
+Otro elemento primario de cualquier lenguaje. Mediante una variable, procedemos a reservar un espacio de memoria en el cual almacenar un valor determinado de un tipo específico de dato, y la identificamos con un nombre arbitrario. Obviamente, las variables sí podrán modificar su valor a lo largo de la ejecución del programa. Vamos con el código:
+
+```
+#define PIN_LED 13
+int frecParpadeo = 10; // definimos la variable frecParpadeo, de tipo entero (int) y le asignamos el valor 10
+
+void setup() {
+  pinMode(PIN_LED, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(PIN_LED, HIGH);
+  delay(frecParpadeo);
+
+  digitalWrite(PIN_LED, LOW);
+  delay(frecParpadeo);
+
+  frecParpadeo = frecParpadeo + 10;
+}
+```
+
+Modificando el código previo, incorporamos la definición de una variable entera (int frecParpadeo = 10); con la sentencia frecParpadeo = frecParpadeo + 10, incrementamos la variable en cada ciclo del loop, y ahora en las sentencias delay, en lugar de colocar un valor fijo, empleamos dicha variable. Esta es una simple demostración de cómo definir, inicializar y modificar una variable, el led comenzará su parpadeo con una frecuencia muy alta (ya que frecParpadeo inicia en 10 => 10 milisegundos), e irá paulatinamente parpadeando más y más despacio.
+
+> En los nombres de variables, se suele usar la convención llamada lowerCamelCase, donde la primer letra de cada palabra en el nombre, se coloca con mayúsculas, excepto la primera, pero también podría escribirse completamente en minúsculas, o si se desea separar las palabras, con guiones bajos, ejemplos: frecuenciaDeParpadeo, frecuenciadeparpadeo, frecuencia_de_parpadeo
+
