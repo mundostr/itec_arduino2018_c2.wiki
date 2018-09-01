@@ -23,11 +23,11 @@ Este IDE no es más que un entorno simplificado, orientado específicamente a la
 
 <h3><b>Importante!</b>:</h3>
 
-<b>Recordar instalar el driver del chip CH340 para poder trabajar con la placa de desarrollo incluida en el kit. Puede descargarse el instalador de Windows desde:
+<b>Recordar instalar el driver del chip CH340 para poder trabajar con la placa de desarrollo incluida en el kit. Puede descargarse la versión para Windows desde:
 
 <a href="http://www.mundostreaming.tv/itec/arduino/soft/CH34x_Install_Windows_v3_4.exe">http://www.mundostreaming.tv/itec/arduino/soft/CH34x_Install_Windows_v3_4.exe</a></b>
 
-Instalado el driver y conectado nuestro Arduino UNO vía USB, dentro del Arduino IDE seleccionaremos el tipo de placa en <i>Herramientas -> Placa</i>, y el puerto en <i>Herramientas -> Puerto</i>, con ello quedaremos listos para ponernos a trabajar!.
+Activado el driver y conectado nuestro Arduino UNO vía USB, dentro del Arduino IDE seleccionaremos el tipo de placa en <i>Herramientas -> Placa</i>, y el puerto en <i>Herramientas -> Puerto</i>, con ello quedaremos listos para ponernos a trabajar!.
 
 <p>&nbsp;</p>
 
