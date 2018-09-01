@@ -26,3 +26,7 @@ La gran comodidad de uso de modelos como el clásico Arduino Uno, se basa en la 
 Una placa de desarrollo Arduino, integra el microcontrolador con elementos como controlador USB, cristal externo de oscilación, regulador de voltaje, entrada para alimentación externa, botón de reset, capacitores, resistencias, diodos, leds y bahías de extensión para los pines del MCU, todo lo cual nos brinda mucha practicidad al momento de probar desarrollos.
 
 Información detallada sobre este tema puede encontrarse en la página de Aprendiendo Arduino: [https://aprendiendoarduino.wordpress.com/2017/08/11/hw-arduino-a-fondo-2/](https://aprendiendoarduino.wordpress.com/2017/08/11/hw-arduino-a-fondo-2/).
+
+Los primeros elementos a los que haremos mención, son las bahías de conectores que pueden observarse en el perímetro de la placa, las cuales no son más que extensiones cómodas de los distintos pines del microcontrolador, más varios pines de tierra (GND) alimentación 3.3 y 5V (para utilizar en sensores por ejemplo), reset y referencia de voltaje externa.
+
+Lógicamente al momento de prototipar, será mucho más cómodo conectar y desconectar elementos en estas bahías, que hacerlo directamente a las salidas del propio micro.
