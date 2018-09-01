@@ -21,6 +21,16 @@ Este IDE no es más que un entorno simplificado, orientado específicamente a la
 
 <p>&nbsp;</p>
 
+<h3><b>Importante!</b>:</h3>
+
+<b>Recordar instalar el driver del chip CH340 para poder trabajar con la placa de desarrollo incluida en el kit. Puede descargarse el instalador de Windows desde:
+
+<a href="http://www.mundostreaming.tv/itec/arduino/soft/CH34x_Install_Windows_v3_4.exe">http://www.mundostreaming.tv/itec/arduino/soft/CH34x_Install_Windows_v3_4.exe</a></b>
+
+Instalado el driver y conectado nuestro Arduino UNO vía USB, dentro del Arduino IDE seleccionaremos el tipo de placa en <i>Herramientas -> Placa</i>, y el puerto en <i>Herramientas -> Puerto</i>, con ello quedaremos listos para ponernos a trabajar!.
+
+<p>&nbsp;</p>
+
 <b>Estructura básica de un sketch de Arduino</b>
 
 `void setup() { }`
@@ -43,4 +53,43 @@ Las constantes, tal cual su nombre lo indica, <b>permiten definir un valor que n
 
 `const tipo nombreVariable = valor (ej: const int pinLed = 3)`
 
-El método #define es más antiguo y ampliamente difundido, aunque técnicamente el ideal es el 2do, mediante const, si bien en muchos casos a nivel práctico será indistinto aplicar uno u otro.
+El método #define es más antiguo y ampliamente difundido, aunque técnicamente lo ideal es la 2da alternativa, mediante const, si bien en muchos casos a nivel práctico será indistinto aplicar uno u otro. El hecho de escribir el nombre de la constante completamente en mayúsculas, se utiliza como convención.
+
+Nuestro primer código será el clásico encendido de un led, y para ello aprenderemos ya algunas funciones clásicas dentro del entorno Arduino:
+
+```
+#define PIN_LED 13
+// también podríamos utilizar const int PIN_LED = 13;
+
+void setup() {
+  pinMode(PIN_LED, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(PIN_LED, HIGH);
+  delay(1000);
+  digitalWrite(PIN_LED, LOW);
+  delay(1000);
+}
+```
+
+En la primer línea utilizamos el método define para definir una constante llamada PIN_LED, con el valor 13.
+La segunda línea comenzando con doble barra (//) es un comentario, para recordar la manera menos habitual pero ideal técnicamente de definir constantes.
+
+Dentro del setup() (recordar que este código se ejecuta solo una vez al iniciar), utilizamos la función pinMode() para configurar el pin identificado por PIN_LED como salida (aprovechando otra constante predefinida, OUTPUT).
+
+En el loop (recordar que este código se ejecuta indefinidamente), aplicamos la función digitalWrite() para escribir un alto (HIGH) en el pin PIN_LED, luego la función delay() para aguardar 1 segundo (1000 milisegundos), repetir digitalWrite() pero escribiendo unbajo en el pin (LOW) y finalmente otro delay de 1s. Ejecutada esta línea, el loop cerrará el ciclo y comenzará nuevamente.
+
+Cable aclarar que en las placas Arduino Uno, disponemos de un led integrado, conectado al pin digital 13, es por esta razón que para este primer ejemplo, no hemos necesitado realizar ninguna conexión externa.
+
+Tenemos nuestro código listo, cómo lo cargamos a la placa?:
+
+* <b>Archivo -> Salvar (tecla rápida CTRL + S)</b>: nos brinda el diálogo de sistema para nombrar y almacenar nuestro código en disco. El IDE de Arduino creará siempre un directorio (carpeta) con el mismo nombre que hemos elegido, y pondrá dentro <b>el archivo, el cual tendrá la extensión .ino</b>.
+
+* <b>Programa -> Verificar/Compilar (CTRL + R)</b>: con este comando iniciamos la secuencia de etapas que incluyen una verificación de sintaxis de nuestro código, el enlace de las distintas librerías y la compilación final del programa, para chequear que todo se encuentre en orden.
+
+* <b>Programa -> Subir (CTRL + U)</b>: este comando incluye los pasos de la opción Verificar/Compilar, y si todo es validado, carga finalmente el código binario en el microcontrolador de nuestra placa, tras ello el Arduino reiniciará y comenzará automáticamente a ejecutar dicho código.
+
+Si hemos seguido los pasos correctamente, tras elegir Programa -> Subir, veremos en la consola de la zona inferior de pantalla, cómo se ejecuta una secuencia de comandos de verificación, enlace y compilación, para subir en última instancia el código final al Arduino, dándonos el mensaje <i>Subido</i> tras completar, con la indicación del espacio utilizado en el micro y demás detalles.
+
+Tendremos que habituarnos a prestar atención a esta consola inferior, aquí el IDE nos detallará también los problemas en caso de encontrar errores de sintaxis, conexión y otros.
