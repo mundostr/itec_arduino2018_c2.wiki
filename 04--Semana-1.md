@@ -43,4 +43,4 @@ Las constantes, tal cual su nombre lo indica, <b>permiten definir un valor que n
 
 `const tipo nombreVariable = valor (ej: const int pinLed = 3)`
 
-El método #define es más antiguo y ampliamente difundido, aunque técnicamente el ideal es el 2do, mediante const, si bien en muchos casos a nivel práctico no generará inconvenientes uno u otro.
+El método #define es más antiguo y ampliamente difundido, aunque técnicamente el ideal es el 2do, mediante const, si bien en muchos casos a nivel práctico será indistinto aplicar uno u otro.
