@@ -55,4 +55,6 @@ El complemento ideal, por supuesto, es un buen estaño de electrónica, el cual 
 
 <img src="https://www.didacticaselectronicas.com/images/stories/virtuemart/product/SM-878AD.jpg" width="300">
 
-<b>Estación de soldadura</b>: nuevamente, una herramienta no tan económica para los comienzos, pero definitivamente muy útil para trabajos de calidad, especialmente cuando necesitamos manejar tamaños pequeños, con componentes delicados de superficie. El soldador de punta común, si bien es muy versátil, por supuesto
+<b>Estación de soldadura</b>: nuevamente, una herramienta no tan económica para los comienzos, pero definitivamente muy útil para trabajos de calidad, especialmente cuando necesitamos manejar tamaños pequeños, con componentes delicados de superficie.
+
+El soldador de punta común, si bien es muy noble, tiene algunas limitaciones al momento de soldar componentes delicados como micros con encapsulado TQFP y otros; la estación de soldadura brinda comodidades como la posibilidad de regular a voluntad la temperatura y controlarla electrónicamente para garantizar estabilidad. También suma una pequeña pistola de calor, que es de gran utilidad al trabajar con elementos de superficie.
