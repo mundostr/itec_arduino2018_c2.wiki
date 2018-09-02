@@ -45,9 +45,9 @@ En los siguientes enlaces se puede obtener información más detallada:
 
 ***
 
-<img src="https://www.circuitspecialists.com/content/104521/sh-813a-0.jpg" width="300">
+<img src="https://images-eu.ssl-images-amazon.com/images/I/4111atEMstL.jpg" width="300">
 
-<b>Soldador de punta</b>: sin dudas un componente accesible e imprescindible para el taller. Hay una enorme variedad de modelos en el mercado, cualquiera con una potencia de 30 o 40W será más que suficiente para nuestros proyectos. Las puntas de soldadura son un tema aparte, aquí es importante elegir correctamente tanto el tamaño como el tipo de punta, según el trabajo a realizar. Por lo general, las puntas cerámicas, si bien son algo más caras, resultan mucho más durables si no sufren golpes.
+<b>Soldador de punta</b>: sin dudas un componente accesible e imprescindible para el taller. Hay una enorme variedad de modelos en el mercado, cualquiera con una potencia de 30 o 40W será más que suficiente para nuestros proyectos. Las puntas de soldadura son un tema aparte, aquí es importante elegir correctamente tanto el tamaño como el tipo de punta, según el trabajo a realizar. Por lo general, las puntas cerámicas, si bien son más caras, resultan mucho más durables si no sufren golpes. El soporte es opcional pero interesante, para mayor comodidad y seguridad al momento de trabajar.
 
 El complemento ideal, por supuesto, es un buen estaño de electrónica, el cual normalmente se vende en rollos de alambre fino con alma de resina (decapante), en proporción 60/40 (estaño/plomo) o cercana. Un estaño de calidad, con soldador de punta limpia a temperatura correcta, son los puntos esenciales para una soldadura efectiva.
 
@@ -58,3 +58,9 @@ El complemento ideal, por supuesto, es un buen estaño de electrónica, el cual 
 <b>Estación de soldadura</b>: nuevamente, una herramienta nada económica para los comienzos, pero definitivamente muy útil para trabajos de calidad, especialmente cuando necesitamos manejar tamaños pequeños, con componentes delicados de superficie.
 
 El soldador de punta común, si bien es muy noble, tiene algunas limitaciones al momento de soldar componentes delicados como micros con encapsulado TQFP y otros; la estación de soldadura brinda la posibilidad de regular a voluntad la temperatura y controlarla electrónicamente para garantizar estabilidad. También suma una pequeña pistola de calor, con la opción de intercambiar salidas de distinto tamaño, regular temperatura y flujo de aire, algo de gran utilidad al trabajar en la soldadura y desoldadura de elementos de superficie. La estación se utiliza normalmente con flux y pasta de soldar.
+
+***
+
+<img src="https://images-eu.ssl-images-amazon.com/images/I/41-YDrYhmmL.jpg" width="300">
+
+<b>Soporte regulable con lupa</b>: un accesorio de bajo costo, muy útil en armados de placas y reparaciones, ya que brinda mucha flexibilidad en el posicionamiento de las partes, para poder trabajar cómodamente con el soldador y el aporte de estaño.
