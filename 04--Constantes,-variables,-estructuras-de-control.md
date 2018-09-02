@@ -156,3 +156,27 @@ void loop() {
 ```
 
 Vemos un código muy similar al anterior, pero al final del loop() principal, hemos agregado una condición if() que chequea si la variable frecParpadeo es mayor o igual a 500; <b>solo</b> si se verifica dicha condición, retorna el valor de frecParpadeo a 10. De esta forma, el led iniciará parpadeando a una frecuencia alta, y paulatinamente irá desacelerando, pero al llegar a una frecuencia de 500 (o el valor inmediatamente superior según el número que utilicemos para incrementar frecParpadeo), comenzará nuevamente a parpadear de forma enérgica.
+
+Dentro del if, para generar nuestra condición, hemos utilizado un <i>operador de comparación</i>, más específicamente el >= (mayor o igual), es decir que la condición será verdadera si frecParpadeo es igual o mayor a 500.
+
+Operadores aritméticos:
+
+* =, igual
+* +, suma
+* -, resta
+* *, multiplicación
+* /, división
+* %, módulo
+
+Operadores de comparación (que debemos utilizar para elaborar las condiciones):
+
+* ==, igual a
+* !=, distinto de
+* <, menor que
+* \>, mayor que
+* <=, menor o igual que
+* \>=, mayor o igual que
+
+En el siguiente enlace, se podrá descargar un cheatsheet imprimible con un resumen de estos operadores y otros conceptos básicos, muy útil para el repaso:
+
+<a href="http://mundostreaming.tv/itec/arduino/cheatsheet_arduino_01.pdf">http://mundostreaming.tv/itec/arduino/cheatsheet_arduino_01.pdf</a>
