@@ -19,3 +19,21 @@ void setup() {
 }
 ```
 
+El argumento <b>38400 indica la velocidad del puerto en baudios</b> (otros valores habituales son por ej 9600, 19200, 57600, 115200). Para utilizar el puerto podemos elegir diferentes valores, aunque uno alto como 115200 puede generarlos problemas, dependiendo de la placa específica que estemos utilizando. 38400 es un rango razonable, con buen equilibrio entre velocidad y compatibilidad.
+
+Una vez activado el <i>Serial</i>, podremos "imprimir" cualquier valor que necesitemos chequear, por ej el de la variable frecParpadeo que hemos venido empleando en los ejemplos, mediante:
+
+```
+Serial.print(frecParpadeo);
+Serial.println(frecParpadeo);
+```
+
+Ambas instrucciones envían el valor de frecParpadeo a la consola serial, la segunda agrega un salto de línea luego de imprimir.
+
+Con estas simples líneas, podremos sacar en cualquier momento el valor de cualquier variable a consola, para monitorear su estado, por supuesto también podremos revisar el valor de entrada recibido en diferentes pines (como el de un botón por ejemplo), o cualquier indicador que necesitemos chequear.
+
+> Si se observan caracteres ascii en la consola, en lugar de una impresión legible, verificar en la zona inferior derecha de la ventana de consola, que el valor de baudios elegido sea el mismo configurado en Serial.begin() dentro del código.
+
+Como alternativa gráfica al monitor, disponemos del plotter serial (<i>Herramientas -> Serial Plotter</i>), que en lugar de imprimirnos los valores numéricos o de texto recibidos, nos dará una representación gráfica de éstos en función del tiempo, muy cómodo para revisar el estado de señales de entrada como pulsadores o sensores.
+
+La consola serial también puede emplearse como <b>entrada</b> para la carga de configuraciones u opciones, algo que veremos más adelante en el taller. No obstante debemos tener siempre presente que la activación de consola supone una pequeña ralentización en la ejecución del código, razón por la cual debemos aprovecharla mayormente para depuración del funcionamiento de nuestro programa, y solo en casos justificados, como entrada o habilitada continuamente en un código de producción.
