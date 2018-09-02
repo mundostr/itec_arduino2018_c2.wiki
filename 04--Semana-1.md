@@ -122,7 +122,37 @@ void loop() {
 }
 ```
 
-Modificando el código previo, incorporamos la definición de una variable entera (int frecParpadeo = 10); con la sentencia frecParpadeo = frecParpadeo + 10, incrementamos la variable en cada ciclo del loop, y ahora en las sentencias delay, en lugar de colocar un valor fijo, empleamos dicha variable. Esta es una simple demostración de cómo definir, inicializar y modificar una variable, el led comenzará su parpadeo con una frecuencia muy alta (ya que frecParpadeo inicia en 10 => 10 milisegundos), e irá paulatinamente parpadeando más y más despacio.
+Modificando el código previo, incorporamos la definición de una variable entera (int frecParpadeo = 10); con la sentencia frecParpadeo = frecParpadeo + 10, incrementamos la variable en cada ciclo del loop, y ahora en las sentencias delay, en lugar de colocar un valor fijo, empleamos dicha variable. Esta es una simple demostración de cómo definir, inicializar y modificar una variable, el led comenzará su parpadeo con una frecuencia muy alta (ya que frecParpadeo inicia en 10 => 10 milisegundos), e irá paulatinamente parpadeando más y más despacio, a medida que el valor de frecParpadeo crezca.
 
-> En los nombres de variables, se suele usar la convención llamada lowerCamelCase, donde la primer letra de cada palabra en el nombre, se coloca con mayúsculas, excepto la primera, pero también podría escribirse completamente en minúsculas, o si se desea separar las palabras, con guiones bajos, ejemplos: frecuenciaDeParpadeo, frecuenciadeparpadeo, frecuencia_de_parpadeo
+> En los nombres de variables se suele usar la convención llamada lowerCamelCase, donde la primer letra de cada palabra en el nombre, se coloca con mayúsculas (excepto la primera), pero también podría escribirse completamente en minúsculas, o si se desea separar las palabras, con guiones bajos, ejemplos: frecuenciaDeParpadeo, frecuenciadeparpadeo, frecuencia_de_parpadeo
 
+<p>&nbsp;</p>
+
+<b>Estructuras de control: if</b>
+
+Agregaremos ahora la primer estructura de control, el <i>if</i>, que nos permitirá verificar si una determinada <i>condición</i> se cumple o no. Solo si dicha condición se verifica, se ejecutará el código contenido en la estructura.
+
+```
+#define PIN_LED 13
+int frecParpadeo = 10;
+
+void setup() {
+  pinMode(PIN_LED, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(PIN_LED, HIGH);
+  delay(frecParpadeo);
+
+  digitalWrite(PIN_LED, LOW);
+  delay(frecParpadeo);
+
+  frecParpadeo = frecParpadeo + 25;
+
+  if (frecParpadeo >= 500) {
+    frecParpadeo = 10;
+  }
+}
+```
+
+Vemos un código muy similar al anterior, pero al final del loop() principal, hemos agregado una condición if() que chequea si la variable frecParpadeo es mayor o igual a 500; <b>solo</b> si se verifica dicha condición, retorna el valor de frecParpadeo a 10. De esta forma, el led iniciará parpadeando a una frecuencia alta, y paulatinamente irá desacelerando, pero al llegar a una frecuencia de 500 (o el valor inmediatamente superior según el número que utilicemos para incrementar frecParpadeo), comenzará nuevamente a parpadear de forma enérgica.
