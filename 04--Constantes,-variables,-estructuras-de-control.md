@@ -97,6 +97,14 @@ Tendremos que habituarnos a prestar atención a esta consola inferior, aquí el 
 
 <b>Nuestro primer código Arduino se encuentra cargado en el micro y funcionando!</b>, el Led integrado en la placa (identificado con la letra L), debe parpadear indefinidamente, encendido durante 1 segundo, apagado durante 1 segundo.
 
+> Ejercicio!: tomar el protoboard y repetir el uso de este primer código, pero encendiendo un led externo, conectado al pin digital 5. Recordar la necesidad de agregar una resistencia de 220 ohm al led, para su funcionamiento correcto con alimentación de 5V.
+
+<img src="http://mundostreaming.tv/itec/arduino/imgs/arduino_ej_led_externo.png" width="500">
+
+Aquí más detalles de cómo calcular la resistencia en función de las características del led, buena lectura para aprendizaje:
+
+<a href="https://hetpro-store.com/TUTORIALES/resistencia-de-led/">Cálculo de resistencias para leds</a>
+
 <p>&nbsp;</p>
 
 <b>Variables</b>
