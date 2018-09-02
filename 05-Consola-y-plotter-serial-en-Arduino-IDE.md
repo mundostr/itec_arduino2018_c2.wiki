@@ -36,4 +36,6 @@ Con estas simples líneas, podremos sacar en cualquier momento el valor de cualq
 
 Como alternativa gráfica al monitor, disponemos del plotter serial (<i>Herramientas -> Serial Plotter</i>), que en lugar de imprimirnos los valores numéricos o de texto recibidos, nos dará una representación gráfica de éstos en función del tiempo, muy cómodo para revisar el estado de señales de entrada como pulsadores o sensores.
 
+<img src="http://mundostreaming.tv/itec/arduino/imgs/arduino_plotter_serie.png" width="800">
+
 La consola serial también puede emplearse como <b>entrada</b> para la carga de configuraciones u opciones, algo que veremos más adelante en el taller. No obstante debemos tener siempre presente que la activación de consola supone una pequeña ralentización en la ejecución del código, razón por la cual debemos aprovecharla mayormente para depuración del funcionamiento de nuestro programa, y solo en casos justificados, como entrada o habilitada continuamente en un código de producción.
