@@ -4,3 +4,7 @@
 <h3>05- Pulsadores, resistencias pullup y pulldown</h3>
 
 <p>&nbsp;</p>
+
+<b>Pulsadores</b>
+
+<img src="https://www.picuino.com/_images/img-0095-c.jpg" width="500">
