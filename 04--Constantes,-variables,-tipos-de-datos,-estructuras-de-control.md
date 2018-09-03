@@ -205,3 +205,7 @@ Operadores de comparación (que debemos utilizar para elaborar las condiciones):
 En el siguiente enlace, se podrá descargar un cheatsheet imprimible con un resumen de estos operadores y otros conceptos básicos, muy útil para el repaso:
 
 <a href="http://mundostreaming.tv/itec/arduino/cheatsheet_arduino_01.pdf">http://mundostreaming.tv/itec/arduino/cheatsheet_arduino_01.pdf</a>
+
+Mayores detalles en la referencia de lenguaje oficial:
+
+<a href="https://www.arduino.cc/reference/en/">https://www.arduino.cc/reference/en/</a>
