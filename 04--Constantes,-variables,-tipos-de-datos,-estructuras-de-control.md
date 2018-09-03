@@ -1,7 +1,7 @@
 <h1><b>FUNDACION INSTITUTO TECNOLOGICO RAFAELA</b></h1>
 <h2><b>Taller Arduino Adultos 2018</b></h2>
 
-<h3>04- Constantes, variables, estructuras de control</h3>
+<h3>04- Constantes, variables, tipos de datos, estructuras de control</h3>
 
 <p>&nbsp;</p>
 
@@ -133,6 +133,23 @@ void loop() {
 Modificando el código previo, incorporamos la definición de una variable entera (int frecParpadeo = 10); con la sentencia frecParpadeo = frecParpadeo + 10, incrementamos la variable en cada ciclo del loop, y ahora en las sentencias delay, en lugar de colocar un valor fijo, empleamos dicha variable. Esta es una simple demostración de cómo definir, inicializar y modificar una variable, el led comenzará su parpadeo con una frecuencia muy alta (ya que frecParpadeo inicia en 10 => 10 milisegundos), e irá paulatinamente parpadeando más y más despacio, a medida que el valor de frecParpadeo crezca.
 
 > En los nombres de variables se suele usar la convención llamada lowerCamelCase, donde la primer letra de cada palabra en el nombre, se coloca con mayúsculas (excepto la primera), pero también podría escribirse completamente en minúsculas, o si se desea separar las palabras, con guiones bajos, ejemplos: frecuenciaDeParpadeo, frecuenciadeparpadeo, frecuencia_de_parpadeo
+
+<p>&nbsp;</p>
+
+<b>Tipos de datos</b>
+
+Al definir variables, funciones y métodos, debemos declarar siempre el tipo de dato al cual hacemos referencia. Entre los más utilizados podemos listar:
+
+* void: vació
+* boolean: true o false
+* char: caracter
+* byte: entero de 0 a 255
+* word: entero de 0 a 65535
+* int: entero de -32768 a 32767
+* long: entero de -2147483648 a 2147483647
+* float: decimal de -3.4028e+38 a 3.4028e+38
+* double: decimal de -3.4028e+38 a 3.4028e+38
+* String: cadena literal
 
 <p>&nbsp;</p>
 
