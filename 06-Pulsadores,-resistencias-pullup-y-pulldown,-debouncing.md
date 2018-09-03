@@ -92,4 +92,10 @@ void loop() {
 }
 ```
 
-Utilizando INPUT_PULLUP, aprovechamos la resistencia interna y el pin queda estabilizado a "1" cuando el pulsador se encuentra libre, pasando a "0" cuando el pulsador es presionado. Solo debemos tener en cuenta al momento del <i>if</i> que verifica el estado del botón, de consultar por "0", que ahora equivale a presionado.
+<b>Utilizando INPUT_PULLUP, aprovechamos la resistencia interna y el pin queda estabilizado a "1" cuando el pulsador se encuentra libre</b>, pasando a "0" cuando el pulsador es presionado. Solo debemos tener en cuenta al momento del <i>if</i> que verifica el estado del botón, de consultar por el estado "0" en lugar del "1".
+
+Con esto, solucionamos la fluctuación del pin, uno de los problemas habituales al momento de utilizar pulsadores en microcontroladores. <b>Chequearemos ahora el 2do problema típico, llamado rebote (bouncing)</b>, con una corrección sencilla, si bien veremos más adelante que podemos manejar esto de forma más efectiva, utilizando directamente una librería para tal fin.
+
+<b>Rebote (bouncing)</b>
+
+El rebote es un inconveniente que se genera al momento de utilizar pulsadores, debido a sus características físicas y a la acción manual a la cual están sujetos.
