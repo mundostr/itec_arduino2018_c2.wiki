@@ -15,7 +15,7 @@ Los pulsadores pueden ser además del tipo <b>normalmente abierto o normalmente 
 
 La conexión para el Arduino es muy sencilla:
 
-<img src="http://mundostreaming.tv/itec/arduino/imgs/arduino_pulsador_simple.png" width="500">
+<img src="http://mundostreaming.tv/itec/arduino/imgs/arduino_pulsador_simple.png#2" width="500">
 
 Como podemos ver, una de las columnas se conecta en el ejemplo a voltaje (3.3V), y la otra al pin digital 5. Escribiendo el siguiente código, podemos tener una lectura continua del estado del pulsador:
 
