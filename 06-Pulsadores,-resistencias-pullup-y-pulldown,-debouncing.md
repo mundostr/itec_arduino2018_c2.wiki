@@ -98,4 +98,78 @@ Con esto, solucionamos la fluctuación del pin, uno de los problemas habituales 
 
 <b>Rebote (bouncing)</b>
 
-El rebote es un inconveniente que se genera al momento de utilizar pulsadores, debido a sus características físicas y a la acción manual a la cual están sujetos.
+El <b>rebote</b> es un inconveniente habitual en los pulsadores, originado por su accionamiento mecánico manual, el cual ocasiona falsas lecturas que pueden fácilmente "confundir" a nuestro código. Modifiquemos el ejemplo anterior para probarlo:
+
+```
+#define PIN_LED 13
+#define PIN_BTN 5
+
+int contador = 0;
+int estadoBtn = 1; // Lo iniciamos en 1 porque utilizamos el INPUT_PULLUP, 1 significa "no presionado"
+
+void setup() {
+  Serial.begin(38400);
+  pinMode(PIN_LED, OUTPUT);
+  pinMode(PIN_BTN, INPUT_PULLUP);
+}
+
+void loop() {
+  estadoBtn = digitalRead(PIN_BTN);
+
+  if (estadoBtn == 0) { // Botón presionado, recordar el estado negado
+    contador = contador + 1;
+    Serial.print("Contador: ");
+    Serial.println(contador);
+  }
+
+  if (contador == 5) {
+    contador = 0;
+    digitalWrite(PIN_LED, HIGH);
+  }
+}
+```
+
+Lo que hacemos aquí, es inicializar un contador e incrementarlo en 1 cada vez que se pulsa el botón. Cuando el contador llegue a 5, debe encenderse el led integrado en el pin 13. Sin embargo, al cargar el código y pulsar solo una vez el botón, vemos que el led enciende.
+
+A qué se debe ésto?, bien, lo que para nosotros físicamente es una sola pulsación, a nivel eléctrico en la frecuencia de operación del microcontrolador, es un tiempo prolongado en el cual toma reiteradas lecturas de pulsación, mientras el botón está moviéndose de su estado abierto a su posición final presionada.
+
+Para solucionarlo, implementamos este código de debouncing sumamente sencillo:
+
+```
+#define PIN_LED 13
+#define PIN_BTN 5
+
+int contador = 0;
+int estadoBtn = 1;
+int estadoActualBtn = estadoBtn;
+
+void setup() {
+  Serial.begin(38400);
+  pinMode(PIN_LED, OUTPUT);
+  pinMode(PIN_BTN, INPUT_PULLUP);
+}
+
+void loop() {
+  estadoBtn = digitalRead(PIN_BTN);
+
+  if (estadoBtn == 0 && estadoActualBtn == 1) { // Botón presionado, recordar estado negado
+    contador = contador + 1;
+    Serial.print("Contador: ");
+    Serial.println(contador);
+  }
+
+  estadoActualBtn = estadoBtn;
+  delay(50);
+
+  if (contador == 5) {
+    contador = 0;
+    digitalWrite(PIN_LED, HIGH);
+  }
+}
+```
+
+Aquí agregamos una nueva variable estadoActualBtn, que inicia con el valor 1, al igual que estadoBtn. La primera vez que presionemos el botón, estadoBtn (que guarda el estado del pin 5) pasará a "0", y estadoActualBtn estará en 1, con lo cual se cumplirá la condición del <i>if</i> y se ejecutará su código interno, aumentándose el contador en 1. De inmediato a través de estadoActualBtn = estadoBtn;, estadoActualBtn pasará a "0", con lo cual en las sucesivas lecturas que se producirán mientras estemos presionando el botón hasta llegar a su posición física final, el <i>if</i> ya no se cumplirá.
+
+Este pequeño truco, junto a un pequeño delay de 50 ms, nos brinda suficiente estabilidad para leer y contar correctamente las pulsaciones del botón. Por supuesto, ni bien liberamos el botón, la próxima lectura de estadoBtn volverá a "1" (recordar que estamos utilizando INPUT_PULLUP = negado), y estadoActualBtn también lo hará, ya que lo estamos asignando debajo del <i>if</i>, quedando listo para captar nuevamente de forma correcta la próxima pulsación.
+
+Como veremos más adelante, esta es una forma funcional pero precaria de control, perfectamente útil para entender los conceptos de funcionamiento, pero que en códigos de producción reemplazaremos habitualmente por otras alternativas.
