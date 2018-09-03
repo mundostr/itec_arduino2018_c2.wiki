@@ -63,4 +63,4 @@ El soldador de punta común, si bien es muy noble, tiene algunas limitaciones al
 
 <img src="https://images-eu.ssl-images-amazon.com/images/I/41-YDrYhmmL.jpg" width="300">
 
-<b>Soporte regulable con lupa</b>: un accesorio de bajo costo, muy útil en armados de placas y reparaciones, ya que brinda mucha flexibilidad en el posicionamiento de las partes, para poder trabajar cómodamente con el soldador y el aporte de estaño.
+<b>Soporte regulable con lupa</b>: un accesorio de bajo costo, muy útil en armados de placas y reparaciones, ya que brinda mucha flexibilidad en el posicionamiento de las partes, liberando las manos para poder trabajar cómodamente con el soldador y el aporte de estaño.
