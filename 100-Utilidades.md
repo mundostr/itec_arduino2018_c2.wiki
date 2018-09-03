@@ -1,1 +1,10 @@
-Utilidades
+<h1><b>FUNDACION INSTITUTO TECNOLOGICO RAFAELA</b></h1>
+<h2><b>Taller Arduino Adultos 2018</b></h2>
+
+<h3>100- Utilidades</h3>
+
+En este apartado iremos listando diversas aplicaciones que serán de gran utilidad para complementar el trabajo con la placa de desarrollo:
+
+* TinkerCAD: el sitio tinkercad.com (<a href="http://tinkercad.com/circuits">http://tinkercad.com/circuits</a>) -perteneciente a Autodesk- incluye un generador de circuitos que puede emplearse de manera gratuita, y resulta de mucha comodidad al momento de dar los primeros pasos en la conexión de elementos. El generador opera también con un simulador que permite cargar código Arduino, incluye componentes y ejemplos preconfigurados.
+
+* Fritzing: <a href="http://fritzing.org">http://fritzing.org</a>, es un soft open source para el diseño de placas de circuito impreso (PCB), con una amplia comunidad de soporte que permite no solo trabajar sobre las placas, sino también documentar y compartir los diseños. Si bien no es una aplicación indispensable en un comienzo, resulta muy práctica por su facilidad de uso al momento de diseñar circuitos de producción para proyectos definitivos.
