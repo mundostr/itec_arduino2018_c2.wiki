@@ -193,7 +193,7 @@ Operadores aritméticos:
 * /, división
 * %, módulo
 
-Operadores de comparación (que debemos utilizar para elaborar las condiciones):
+Operadores booleanos (que debemos utilizar para elaborar las condiciones):
 
 * ==, igual a
 * !=, distinto de
