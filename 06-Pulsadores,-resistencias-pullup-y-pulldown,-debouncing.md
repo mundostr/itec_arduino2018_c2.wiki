@@ -15,7 +15,7 @@ Los pulsadores pueden ser además del tipo <b>normalmente abierto o normalmente 
 
 La conexión para el Arduino es muy sencilla:
 
-<img src="http://mundostreaming.tv/itec/arduino/imgs/arduino_pulsador_simple.png#2" width="500">
+<img src="http://mundostreaming.tv/itec/arduino/imgs/arduino_pulsador_simple.png#3" width="500">
 
 Como podemos ver, una de las columnas se conecta en el ejemplo a voltaje (3.3V), y la otra al pin digital 5. Escribiendo el siguiente código, podemos tener una lectura continua del estado del pulsador:
 
@@ -44,7 +44,7 @@ Podemos verificar que al mantener pulsado el botón, la lectura del pin se estab
 
 <b>Resistencia pull down</b>
 
-<img src="http://mundostreaming.tv/itec/arduino/imgs/arduino_pulsador_pulldown.png" width="500">
+<img src="http://mundostreaming.tv/itec/arduino/imgs/arduino_pulsador_pulldown.png#3" width="500">
 
 <b>La solución al problema de fluctuación es muy sencilla, solo debemos agregar una conexión en el botón, utilizando una resistencia (de 10k habitualmente) a tierra, a esta resistencia la llamamos de pull down</b>.
 
@@ -58,7 +58,7 @@ Si volvemos a ejecutar nuestro código y observamos la consola o el plotter seri
 
 Podemos también invertir la situación, manteniendo el pin 5 siempre en "1", y pasándolo a "0" al presionar el botón.
 
-<img src="http://mundostreaming.tv/itec/arduino/imgs/arduino_pulsador_pullup.png" width="500">
+<img src="http://mundostreaming.tv/itec/arduino/imgs/arduino_pulsador_pullup.png#3" width="500">
 
 El funcionamiento es idéntico, pero ahora las condiciones se encuentran invertidas, o como decimos habitualmente, <b>"negadas"</b>. En la consola serial tendremos que observar continuamente "1s" con el botón liberado, y "0s" al presionarlo. <b>La resistencia, al estar conectada ahora a voltaje, se denomina de pull up</b>.
 
@@ -70,7 +70,7 @@ El funcionamiento es idéntico, pero ahora las condiciones se encuentran inverti
 
 La buena noticia es que <b>el Arduino Uno, incluye resistencias de pull up internas (no así de pull down) que podemos habilitar desde código</b>, de esta manera no tendremos necesidad de agregar la resistencia externa, conectando solo el pulsador:
 
-<img src="http://mundostreaming.tv/itec/arduino/imgs/arduino_pulsador_pullup_interna.png" width="500">
+<img src="http://mundostreaming.tv/itec/arduino/imgs/arduino_pulsador_pullup_interna.png#3" width="500">
 
 Para indicar que el pin 5 debe utilizar una resistencia de pull up interna, empleamos la constante INPUT_PULLUP:
 
