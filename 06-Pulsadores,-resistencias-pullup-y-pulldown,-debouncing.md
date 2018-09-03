@@ -172,4 +172,4 @@ Aquí agregamos una nueva variable estadoActualBtn, que inicia con el valor 1, a
 
 Este sencillo truco, junto a un pequeño delay de 50 ms, nos brinda suficiente estabilidad para leer y contar correctamente las pulsaciones del botón. Por supuesto, ni bien liberamos el botón, la próxima lectura de estadoBtn volverá a "1" (recordar que estamos utilizando INPUT_PULLUP = negado), y estadoActualBtn también lo hará, ya que lo estamos asignando debajo del <i>if</i>, quedando listo para captar nuevamente de forma correcta la próxima pulsación.
 
-Como veremos más adelante, esta es una forma funcional pero precaria de control, perfectamente útil para entender los conceptos de funcionamiento, pero que en códigos de producción reemplazaremos habitualmente por otras alternativas.
+Como veremos más adelante, esta es una forma funcional pero precaria de control, perfectamente útil para entender los conceptos de trabajo, pero que en códigos de producción reemplazaremos habitualmente por otras alternativas.
