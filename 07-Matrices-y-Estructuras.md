@@ -42,3 +42,25 @@ si queremos actualizar ese 6 a por ejemplo un 11, colocamos:
 ```
 mtrNumeros[1] = 11;
 ```
+
+Ejemplo. :
+
+```
+unsigned int mtrNumeros[] = {2, 6, 3, 2};
+unsigned int sumatoria = 0;
+
+void setup() {
+  Serial.begin(38400);
+  
+  for (byte i = 0; i < 4; i++) {
+    sumatoria = sumatoria + mtrNumeros[i];
+    Serial.println(mtrNumeros[i]);
+  }
+
+  Serial.println();
+  Serial.println(sumatoria);
+}
+
+void loop() {
+}
+```
