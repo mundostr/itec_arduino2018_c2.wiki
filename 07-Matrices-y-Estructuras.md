@@ -25,5 +25,6 @@ int mtrNumeros[4] = {2, 6, 3, 2};
 
 ```
 unsigned int mtrNumeros[4] = {2, 6, 3, 2};
+```
 
-mtrNumeros se declara entonces con una matriz (array) de 4 elementos, que serán números enteros positivos.
+mtrNumeros se declara entonces como una matriz (array) de 4 elementos, que serán números enteros positivos. Lógicamente, si intentamos modificar cualquiera de los items a un número negativo, al momento de compilar obtendremos un error.
