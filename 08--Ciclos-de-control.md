@@ -84,7 +84,8 @@ void setup() {
     // entonces el pulsador "libre" estará en "1" y presionado en "0"
   }
 
-  Serial.println("Boton pulsado, iniciamos secuencia.");
+  Serial.println("Boton pulsado, en 5 segs iniciamos secuencia.");
+  delay(5000);
 }
 
 void loop() {
