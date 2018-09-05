@@ -16,3 +16,5 @@ En este apartado iremos listando diversas aplicaciones que serán de gran utilid
 * <b>Calculadora de resistencias</b>: <a href="https://es.rs-online.com/web/generalDisplay.html?id=infozone/calculators&file=4band">calculadora de resistencias</a> es una de las muchas páginas disponibles para cálculo de resistencias de carbón (las más comunes). Podemos obtener el valor ingresando su codificación de colores, o viceversa.
 
 * <b>Calculadora de resistencias SMD</b>: <a href="https://www.inventable.eu/paginas/SmdResCalculator/SmdResCalculator.html" target="_blank">calculadora de resistencias SMD</a> es una utilidad equivalente, pero empleada en el cálculo de resistencias de superficie (SMD), las cuales utilizan diferentes codificaciones numéricas en lugar de colores.
+
+<a href="https://www.inventable.eu/2014/07/05/como_se_leen_las_resistencias_smd/">Cómo leer la codificación numérica de resistencias SMD</a>
