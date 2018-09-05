@@ -27,7 +27,7 @@ int mtrNumeros[4] = {2, 6, 3, 2};
 unsigned int mtrNumeros[4] = {2, 6, 3, 2};
 ```
 
-mtrNumeros se declara entonces como una matriz (array) de 4 elementos, que serán números enteros positivos. Lógicamente, si intentamos modificar cualquiera de los items a un número negativo, al momento de compilar obtendremos un error.
+mtrNumeros se declara entonces como una matriz (array) de 4 elementos, que serán números enteros positivos. Lógicamente, si cambiamos cualquiera de los items a un número negativo, al momento de compilar obtendremos un error.
 
 La lectura o asignación de valores se realiza utilizando el índice de ubicación del item en la matriz, <b>pero cuidado!, recordando siempre que dicho índice comienza en 0, no en 1</b>. Si escribimos por ejemplo:
 
