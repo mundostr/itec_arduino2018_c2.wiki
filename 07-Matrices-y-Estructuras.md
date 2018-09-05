@@ -1,0 +1,29 @@
+<h1><b>FUNDACION INSTITUTO TECNOLOGICO RAFAELA</b></h1>
+<h2><b>Taller Arduino Adultos 2018</b></h2>
+
+<h3>07- Matrices y Estructuras</h3>
+
+<p>&nbsp;</p>
+
+<b>Matrices</b>
+
+En muchas oportunidades, vamos a tener necesidad de almacenar datos en bloques para poder manejarlos con mayor comodidad. <b>Una matriz no es más que una colección de variables que comparten el mismo nombre, y se diferencian entre sí por un índice que indica su ubicación dentro de la matriz</b>.
+
+La asignación se realiza identificando también el tipo de dato con el que se va a trabajar, pero agregando corchetes ([ y ]) al nombre, y encerrando los items que componen la matriz entre llaves, separados por comas. De esta forma, si queremos declarar una matriz llamada mtrNumeros, que almacene 4 números enteros, escribimos:
+
+```
+int mtrNumeros[] = {2, 6, 3, 2};
+```
+
+o bien, si conocemos de antemano la cantidad de items que contendrá, reservamos solo la cantidad específica de espacios necesarios:
+
+```
+int mtrNumeros[4] = {2, 6, 3, 2};
+```
+
+> Recordar que en los tipos de datos capaces de manejar tanto valores positivos como negativos, podemos ahorrar recursos utilizando el modificador "unsigned" por delante, si sabemos que dichos valores no serán nunca negativos. Para esta declaración sería:
+
+```
+unsigned int mtrNumeros[4] = {2, 6, 3, 2};
+
+mtrNumeros se declara entonces con una matriz (array) de 4 elementos, que serán números enteros positivos.
