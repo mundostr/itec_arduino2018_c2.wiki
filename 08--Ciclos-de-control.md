@@ -23,7 +23,7 @@ En oportunidades necesitaremos generar ciclos indefinidos, y en otras, ciclos qu
 
 <b>Ciclo for</b>
 
-El ciclo o bucle <i>for()</i> nos permite ejecutar comandos una cierta cantidad de veces, por ejemplo para incrementar una variable o recorrer una matriz. La sintaxis es:
+<b>El ciclo o bucle <i>for()</i> nos permite precisamente ejecutar comandos una cierta cantidad de veces</b>, por ejemplo para incrementar una variable o recorrer una matriz. La sintaxis es:
 
 ```
 int contador;
@@ -52,13 +52,14 @@ for (byte i = 0; i < 4; i++) {
 
 <b>Ciclo o bucle while()</b>
 
-A diferencia de <i>for()</i>, <i>while() ejecuta un ciclo indefinidamente, mientras se cumpla la condición especificada. Si deseamos reescribir el contador de arriba con <i>while()</i>, lo hacemos de la siguiente manera:
+A diferencia de <i>for()</i>, <b>while() ejecuta un ciclo indefinidamente, mientras se cumpla la condición especificada</b>, tan pronto dicha condición deje de cumplirse, el ciclo finalizará. Si deseamos reescribir el contador de arriba con <i>while()</i>, lo hacemos de la siguiente manera:
 
 ```
 int ciclo = 0;
 int contador = 0;
 
 while (ciclo < 4) {
+  ciclo = ciclo + 1;
   contador = contador + 3; 
 }
 ```
