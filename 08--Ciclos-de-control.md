@@ -70,8 +70,11 @@ Vemos que en esta situación los códigos son equivalentes, podríamos activar e
 #define PIN_PULSADOR 7
 
 void setup() {
+  Serial.begin(38400);
   pinMode(PIN_PULSADOR, INPUT_PULLUP);
 
+  Serial.println("Aguardando pulsacion de boton...");
+  
   while(digitalRead(PIN_PULSADOR) == HIGH) {
     delay(50);
     // Simplemente mientras leamos un "1" o HIGH en el pin del pulsador, quedaremos aquí en espera
@@ -80,6 +83,8 @@ void setup() {
     // Recordar que se encuentra negado al utilizar INPUT_PULLUP,
     // entonces el pulsador "libre" estará en "1" y presionado en "0"
   }
+
+  Serial.println("Boton pulsado, iniciamos secuencia.");
 }
 
 void loop() {
