@@ -7,7 +7,7 @@
 
 <b>Matrices</b>
 
-En muchas oportunidades, vamos a tener necesidad de almacenar datos en bloques para poder manejarlos con mayor comodidad. <b>Una matriz no es más que una colección de variables que comparten el mismo nombre, y se diferencian entre sí por un índice que indica su ubicación dentro de la matriz</b>.
+En muchas oportunidades, vamos a tener necesidad de almacenar datos en bloques para poder manejarlos con mayor comodidad. <b>Una matriz no es más que una colección de variables que comparten el mismo nombre, y se diferencian entre sí por un índice que indica su ubicación dentro de la matriz</b>. Esto nos permite ganar claridad y organizar de manera más conveniente nuestro código.
 
 La asignación se realiza identificando también el tipo de dato con el que se va a trabajar, pero agregando corchetes ([ y ]) al nombre, y encerrando los items que componen la matriz entre llaves, separados por comas. De esta forma, si queremos declarar una matriz llamada mtrNumeros, que almacene 4 números enteros, escribimos:
 
@@ -28,3 +28,11 @@ unsigned int mtrNumeros[4] = {2, 6, 3, 2};
 ```
 
 mtrNumeros se declara entonces como una matriz (array) de 4 elementos, que serán números enteros positivos. Lógicamente, si intentamos modificar cualquiera de los items a un número negativo, al momento de compilar obtendremos un error.
+
+La lectura o asignación de valores se realiza utilizando el índice de ubicación del item en la matriz, <b>pero cuidado!, recordando siempre que dicho índice comienza en 0, no en 1</b>. Si escribimos por ejemplo:
+
+```
+int var01 = mtrNumeros[1];
+```
+
+la variable var01 asumirá el valor 6
