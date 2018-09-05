@@ -36,3 +36,9 @@ int var01 = mtrNumeros[1];
 ```
 
 la variable var01 asumirá el valor 6
+
+si queremos actualizar ese 6 a por ejemplo un 11, colocamos:
+
+```
+mtrNumeros[1] = 11;
+```
