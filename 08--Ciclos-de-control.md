@@ -88,6 +88,7 @@ void setup() {
 }
 
 void loop() {
+  Serial.println("Ejecutando loop()");
   // Aquí ejecutamos el código cíclico, pero el loop() no comenzará hasta tanto deje de cumplirse la condición del while()
 }
 ```
