@@ -41,13 +41,13 @@ Mayores detalles sobre límites de corriente en Arduino:
 
 <p>&nbsp;</p>
 
-<b>Componentes electrónicos tradicionales</b>
+<h3>Componentes electrónicos tradicionales</h3>
 
-Siempre resulta útil un repaso de los componentes analógicos de uso común, que vemos en todo circuito pero muchas veces olvidamos su comportamiento básico. En el caso de Arduino, al utilizar placas preensambladas, no tendremos necesidad de soldar desde cero este tipo de elementos, pero es bueno tener frescos los detalles de cada uno para entender su utilidad en los diferentes proyectos que realicemos:
+Siempre resulta útil un repaso de los componentes analógicos de uso común, que vemos en todo circuito pero muchas veces olvidamos su comportamiento básico. En el caso de Arduino, al utilizar placas preensambladas, no tendremos necesidad de soldar desde cero este tipo de elementos, pero es bueno tener frescos los detalles de cada uno para entender su utilidad cuando deseemos ensamblar placas más personalizadas:
 
 <b>Resistencia</b>
 
-La resistencia es un elemento pasivo que se opone al paso de corriente, permitiéndonos por lo tanto controlar voltaje y corriente en nuestros circuitos. Su medida se expresa en Ohms. Puede ser tanto del tipo <i>fijo</i> como <i>variable</i>, también tenemos <i>especiales</i> aplicadas a distintas variantes de sensores.
+<b>La resistencia es un elemento pasivo que se opone al paso de corriente, permitiéndonos por lo tanto controlar voltaje y corriente en nuestros circuitos</b>. Puede conectarse indistintamente en uno u otro sentido, es decir, no tiene polaridad, y su medida se expresa en Ohms. Existen de tipo <i>fijo</i> como <i>variable</i>, también tenemos <i>especiales</i> dedicadas a distintos sensores.
 
 <img src="https://ardronics.files.wordpress.com/2016/01/tipos-de-resistencias1.jpg?w=320&h=204" width="400">
 
@@ -59,8 +59,26 @@ También tenemos las de <i>superficie</i>, las que en lugar de codificación de 
 
 <a href="https://www.inventable.eu/2014/07/05/como_se_leen_las_resistencias_smd/">Lectura códigos resistencias superficie</a>
 
+<b>Especiales</b>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Fotocelda.jpg/200px-Fotocelda.jpg" width="200">
+
+Diversos sensores, utilizan una resistencia para medir la variación de la magnitud, un caso típico es el de los <i>LDR o fotorresistores</i>, que varían su resistencia en función de la cantidad de luz que incide sobre ellos, modificando por ende el voltaje en su salida.
+
 <b>Potenciómetro</b>
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Potentiometer.jpg/245px-Potentiometer.jpg" width="250">
 
-El potenciómetro es también una resistencia, pero que puede ser regulada para modificar su salida. Existen diversos tipos, tanto de regulación por rotación como por deslizamiento, de tipo lineal, logarítmico, antilogarítmico y otros. Más info en <a href="http://ziickpaininfiniteoo.blogspot.com/2011/11/potenciometro.html">tipos de potenciómetros</a>. Es un elemento de gran utilidad para disponer de una posibilidad de regulación física dentro del esquema del circuito, a veces también cumplen funciones más activas como por ejemplo en la operación de pequeños servomotores y otros.
+<b>El potenciómetro es también una resistencia, pero que puede ser regulada para modificar su salida</b>. Existen diversos tipos, tanto de <i>regulación por rotación como por deslizamiento, de tipo lineal, logarítmico, antilogarítmico y otros</i>. Más info en <a href="http://ziickpaininfiniteoo.blogspot.com/2011/11/potenciometro.html">tipos de potenciómetros</a>. Es un elemento de gran utilidad para disponer de una posibilidad de regulación física dentro del esquema del circuito, a veces también cumple funciones más activas como por ejemplo en la operación de pequeños servomotores y otros.
+
+<b>Capacitor o condensador</b>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Capacitors_%287189597135%29.jpg/1200px-Capacitors_%287189597135%29.jpg" width="300">
+
+<b>El capacitor es también un elemento pasivo, que puede almacenar energía sustentando un campo eléctrico</b>.
+
+El tipo más común es el <i>electrólítico (diseño cilíndrico)</i>, <b>que tiene polaridad!</b>, debemos siempre prestar atención al momento de conectarlo ya que lo inutilizaremos si lo hacemos al revés. El otro tipo habitual, <i>cerámico</i> (formato estilo lenteja), no es polarizado.
+
+Al recibir voltaje, durante un breve período, fluirá corriente que se acumulará en sus placas. Si se desconecta luego el voltaje, la carga y tensión asociada se conservarán por un período de tiempo, que dependerá del valor del capacitor. La unidad utilizada en la valoración de capacitores, es el <i>Faradio</i> (uF = microfarados, pF = picofaradios, nF = nanofaradios).
+
+El capacitor por ende, permite equilibrar los consumos de nuestro circuito, ya que puede cargarse y descargarse de manera instantánea según se requiera.
