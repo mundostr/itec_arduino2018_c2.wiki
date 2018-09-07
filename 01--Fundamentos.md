@@ -38,3 +38,29 @@ Mayores detalles sobre límites de corriente en Arduino:
 <img src="http://www.mundostreaming.tv/itec/arduino/imgs/con_paralelo.gif" width="250">
 
 <b>Conexión en paralelo</b>: en este caso todos los componentes son alimentados al mismo tiempo (terminales de entrada y de salida unidos entre sí), cada uno limita su propia corriente. <b>La resistencia total del circuito será la inversa de la suma de las resistencias parciales</b>, (1/RT = 1/R1 + 1/R2), con lo cual en el gráfico la R total será 1/RT = 1 / 10 + 1 / 10; 1/RT = 0,2; RT = 1 / 0,2 = 5, la I será 9 / 5 = 1,8 mAh y la pot de 16,2 mW.
+
+<p>&nbsp;</p>
+
+<b>Componentes electrónicos tradicionales</b>
+
+Siempre resulta útil un repaso de los componentes analógicos de uso común, que vemos en todo circuito pero muchas veces olvidamos su comportamiento básico. En el caso de Arduino, al utilizar placas preensambladas, no tendremos necesidad de soldar desde cero este tipo de elementos, pero es bueno tener frescos los detalles de cada uno para entender su utilidad en los diferentes proyectos que realicemos:
+
+<b>Resistencia</b>
+
+La resistencia es un elemento pasivo que se opone al paso de corriente, permitiéndonos por lo tanto controlar voltaje y corriente en nuestros circuitos. Su medida se expresa en Ohms. Puede ser tanto del tipo <i>fijo</i> como <i>variable</i>, también tenemos <i>especiales</i> aplicadas a distintas variantes de sensores.
+
+<img src="https://ardronics.files.wordpress.com/2016/01/tipos-de-resistencias1.jpg?w=320&h=204" width="400">
+
+Dentro de las <i>fijas</i>, las de carbón son las que encontraremos en cualquier casa de electrónica y podremos soldar fácilmente a nuestras placas. Estas resistencias utilizan una codificación de colores para identificar su tamaño, obtendremos las equivalencias en muchas calculadoras online, como por ejemplo:
+
+<a href="https://es.rs-online.com/web/generalDisplay.html?id=infozone/calculators&file=4band">Calculadora online resistencias carbón</a>
+
+También tenemos las de <i>superficie</i>, las que en lugar de codificación de colores emplean una numérica, que puede ser de varios tipos, pero como el caso anterior, es fácil recurrir a una calculadora si no se recuerda un código específico:
+
+<a href="https://www.inventable.eu/2014/07/05/como_se_leen_las_resistencias_smd/">Lectura códigos resistencias superficie</a>
+
+<b>Potenciómetro</b>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Potentiometer.jpg/245px-Potentiometer.jpg" width="250">
+
+El potenciómetro es también una resistencia, pero que puede ser regulada para modificar su salida. Existen diversos tipos, tanto de regulación por rotación como por deslizamiento, de tipo lineal, logarítmico, antilogarítmico y otros. Más info en <a href="http://ziickpaininfiniteoo.blogspot.com/2011/11/potenciometro.html">tipos de potenciómetros</a>. Es un elemento de gran utilidad para disponer de una posibilidad de regulación física dentro del esquema del circuito, a veces también cumplen funciones más activas como por ejemplo en la operación de pequeños servomotores y otros.
