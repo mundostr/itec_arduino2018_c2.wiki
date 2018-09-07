@@ -94,4 +94,4 @@ void loop() {
 }
 ```
 
-> Atención!: no debemos olvidar que en estos casos estamos realizando una tarea a la vez, como veremos más adelante, cuando sea necesario manejar varias tareas de forma simultánea, deberemos tener mucho cuidado en el empleo de <i>delay() o while()</i>, ya que interrumpirán por completo el resto de las operaciones hasta tanto finalicen.
+> Atención!: no debemos olvidar que en estos casos estamos realizando una tarea a la vez, como veremos más adelante, cuando sea necesario manejar varias tareas de forma simultánea dentro del <i>loop()</i>, deberemos tener mucho cuidado en el empleo de <i>delay() o while()</i>, ya que interrumpirán por completo el resto de las operaciones hasta tanto finalicen.
