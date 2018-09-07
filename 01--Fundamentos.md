@@ -71,7 +71,7 @@ Diversos sensores, utilizan una resistencia para medir la variación de la magni
 
 <b>El potenciómetro es también una resistencia, pero que puede ser regulada para modificar su salida</b>. Existen diversos tipos, tanto de <i>regulación por rotación como por deslizamiento, de tipo lineal, logarítmico, antilogarítmico y otros</i>. Más info en <a href="http://ziickpaininfiniteoo.blogspot.com/2011/11/potenciometro.html">tipos de potenciómetros</a>. Es un elemento de gran utilidad para disponer de una posibilidad de regulación física dentro del esquema del circuito, a veces también cumple funciones más activas como por ejemplo en la operación de pequeños servomotores y otros.
 
-<b>Capacitor o condensador</b>
+<a href="https://es.wikipedia.org/wiki/Condensador_el%C3%A9ctrico"><b>Capacitor o condensador</b></a>
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Capacitors_%287189597135%29.jpg/1200px-Capacitors_%287189597135%29.jpg" width="300">
 
@@ -81,4 +81,4 @@ El tipo más común es el <i>electrólítico (diseño cilíndrico)</i>, <b>que t
 
 Al recibir voltaje, durante un breve período, fluirá corriente que se acumulará en sus placas. Si se desconecta luego el voltaje, la carga y tensión asociada se conservarán por un período de tiempo, que dependerá del valor del capacitor. La unidad utilizada en la valoración de capacitores, es el <i>Faradio</i> (uF = microfarados, pF = picofaradios, nF = nanofaradios).
 
-El capacitor por ende, permite equilibrar los consumos de nuestro circuito, ya que puede cargarse y descargarse de manera instantánea según se requiera.
+Permite, por ende, equilibrar los consumos de nuestro circuito, ya que puede cargarse y descargarse de manera instantánea según se requiera.
