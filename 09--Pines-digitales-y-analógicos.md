@@ -71,4 +71,15 @@ void loop() {
 }
 ```
 
-<b>Los valores que veremos ahora en la consola serial, se encontrarán entre 0 y 6, "mapeados" en ese rango de acuerdo a la lectura original entre 0 y 1023. Si por ejemplo colocamos al pot en su posición media (estando entonces la lectura analógica alrededor de 512), en la consola tendremos el valor 3</b>. <i>Atención!, ésto se verificará si estamos empleando un pot lineal, no así con uno de tipo logarítmico en el que la variación no es progresiva.
+<b>Los valores que veremos ahora en la consola serial, se encontrarán entre 0 y 6, "mapeados" en ese rango de acuerdo a la lectura original entre 0 y 1023. Si por ejemplo colocamos al pot en su posición media (estando entonces la lectura analógica alrededor de 512), en la consola tendremos el valor 3</b>. <i>Atención!, ésto se verificará si estamos empleando un pot lineal, no así con uno de tipo logarítmico en el que la variación no es progresiva</i>.
+
+> <i>Si bien la función map() de Arduino es muy cómoda, tiene la limitación de operar solamente con valores enteros</i>, con lo cual si queremos mapear el valor del pin a un rango de 3.2 a 4.2V para controlar por ejemplo el estado de carga de una batería lipo de 1 celda, no tendríamos una buena resolución para trabajar. <i>En ese caso deberemos escribir una función de mapeo personalizada que opere con float, o bien realizar el cálculo directamente de manera manual</i>.
+
+Podremos agregar a nuestro código una función personalizada para emplear en lugar de la <i>map()</i> standard:
+
+```
+// Función alternativa al map() standard con decimales
+float mapFloat(float x, float min_orig, float max_orig, float min_salida, float max_salida) {
+  return (x - min_orig) * (max_salida - min_salida) / (max_orig - min_orig) + min_salida;
+}
+```
