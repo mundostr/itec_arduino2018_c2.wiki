@@ -202,6 +202,33 @@ Operadores booleanos (que debemos utilizar para elaborar las condiciones):
 * <=, menor o igual que
 * \>=, mayor o igual que
 
+<p>&nbsp;</p>
+
+<b>Estructuras de control: if else</b>
+
+Como mencionamos, el código contenido entre las llaves de la estructura <i>if</i>, solo se ejecutará si se cumple la condición indicada, pero habrá casos en los cuales necesitaremos ejecutar un determinado código si se cumple, u otro si no se cumple, de forma excluyente:
+
+```
+const byte PIN_SWITCH = 3;
+
+void setup() {
+  Serial.begin(38400);
+
+  if (digitalRead(PIN_SWITCH) == 1) {
+    Serial.println("Switch activado");
+  } else {
+    Serial.println("Switch desactivado");
+  }
+}
+
+void loop() {
+}
+```
+
+Podemos ver en esta fracción muy simple de código, que según la lectura del switch conectado en el pin 3, mostraremos una u otra notificación en consola serie.
+
+<p>&nbsp;</p>
+
 En el siguiente enlace, se podrá descargar un cheatsheet imprimible con un resumen de estos operadores y otros conceptos básicos, muy útil para el repaso:
 
 <a href="http://mundostreaming.tv/itec/arduino/cheatsheet_arduino_01.pdf">http://mundostreaming.tv/itec/arduino/cheatsheet_arduino_01.pdf</a>
