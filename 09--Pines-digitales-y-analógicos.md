@@ -46,3 +46,29 @@ void loop() {
 <b>Como vemos, solo declaramos una constante para hacer referencia al pin donde tenemos conectado el potenciómetro (en este caso el A0 o 14), lo configuramos como entrada y lo leemos cíclicamente en el <i>loop()</i>, pero utilizando ahora la función <i>analogRead()</i> en lugar de <i>digitalRead()</i></b>.
 
 Tras subir el código a la placa y abrir la consola serial, comenzaremos a ver una secuencia de las lecturas recibidas del pin A0, y al mover el potenciómetro, esta lectura cambiará entre 0 y 1023 (recordar que si deseamos cambiar el sentido de incremento del potenciómetro, solo invertimos 5V y GND en sus extremos).
+
+<p>&nbsp;</p>
+
+<b>Reorganizando los datos de lectura con <i>map()</i></b>
+
+Sabemos que la lectura tomada del pin analógico, será proporcional al voltaje recibido, el que a su vez responderá por ejemplo en el caso de un sensor, al nivel de la magnitud que esté controlando (temperatura, presión, humedad, luminosidad, etc), pero a efectos de darle mayor utilidad en nuestro código, necesitaremos reconvertir esa lectura a un valor que resulte más cómodo para nosotros. Podremos hacerlo a través de la función <i>map()</i>, modificando el código anterior a lo siguiente:
+
+```
+const byte PIN_POT = 14; // Utilizamos el analógico A0
+int lectura;
+int lecturaConvertida;
+
+void setup() {
+  Serial.begin(38400);
+  pinMode(PIN_POT, INPUT);
+}
+
+void loop() {
+  lectura = analogRead(PIN_POT);
+  lecturaConvertida = map(lectura, 0, 1023, 0, 6);
+  Serial.println(lecturaConvertida);
+  delay(5);
+}
+```
+
+Los valores que veremos ahora en la consola serial, se encontrarán entre 0 y 6, "mapeados" en ese rango de acuerdo a la lectura original entre 0 y 1023. Si por ejemplo colocamos al pot en su posición media (estando entonces la lectura analógica alrededor de 512), en la consola tendremos el valor 3.
