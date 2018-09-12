@@ -71,4 +71,4 @@ void loop() {
 }
 ```
 
-Los valores que veremos ahora en la consola serial, se encontrarán entre 0 y 6, "mapeados" en ese rango de acuerdo a la lectura original entre 0 y 1023. Si por ejemplo colocamos al pot en su posición media (estando entonces la lectura analógica alrededor de 512), en la consola tendremos el valor 3.
+<b>Los valores que veremos ahora en la consola serial, se encontrarán entre 0 y 6, "mapeados" en ese rango de acuerdo a la lectura original entre 0 y 1023. Si por ejemplo colocamos al pot en su posición media (estando entonces la lectura analógica alrededor de 512), en la consola tendremos el valor 3</b>. <i>Atención!, ésto se verificará si estamos empleando un pot lineal, no así con uno de tipo logarítmico en el que la variación no es progresiva.
