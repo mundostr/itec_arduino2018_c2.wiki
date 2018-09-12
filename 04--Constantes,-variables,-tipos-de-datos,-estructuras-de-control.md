@@ -140,7 +140,7 @@ Modificando el código previo, incorporamos la definición de una variable enter
 
 Al definir variables, funciones y métodos, debemos declarar siempre el tipo de dato al cual hacemos referencia. Entre los más utilizados podemos listar:
 
-* void: vació
+* void: vacío, lo empleamos en funciones que no deben retornar ningún valor
 * boolean: true o false
 * char: caracter
 * byte: entero de 0 a 255
