@@ -17,9 +17,9 @@ void loop() {
 }
 ```
 
-Recordemos que ambas funciones deben encontrarse siempre en el código Arduino que utilicemos, setup() será ejecutada solo una vez al inicio, y lo que coloquemos dentro de <b>loop() se ejecutará secuencialmente de manera indefinida</b> mientras la placa permanezca energizada. <b>loop() por ende, es un ciclo indefinido</b>.
+Recordemos que ambas funciones deben encontrarse siempre en el código Arduino que utilicemos, setup() será ejecutada solo una vez al inicio, y lo que coloquemos dentro de <b>loop() se ejecutará secuencialmente de manera indefinida</b> mientras la placa permanezca energizada. <b>loop() por ende, es un ciclo infinito</b>.
 
-En oportunidades necesitaremos generar ciclos indefinidos, y en otras, ciclos que se ejecuten solo una determinada cantidad de veces.
+En oportunidades necesitaremos generar ciclos infinitos, y en otras, ciclos que se ejecuten solo una determinada cantidad de veces.
 
 <b>Ciclo for</b>
 
