@@ -41,8 +41,8 @@ void loop() {
 }
 ```
 
-> En el Arduino Uno, podemos indistintamente hacer referencia a los pines analógicos como A0 a A5 a 14 a 19
+> En el Arduino Uno, podemos indistintamente hacer referencia a los pines analógicos como A0 a A5, o 14 a 19
 
-Como vemos en el código, solo declaramos una constante para hacer referencia al pin donde tenemos conectado el potenciómetro (en este caso el A0 o 14), lo configuramos como entrada y leemos cíclicamente en el <i>loop()</i> este pin, pero utilizando ahora la función <i>analogRead()</i> en lugar de <i>digitalRead()</i>.
+<b>Como vemos, solo declaramos una constante para hacer referencia al pin donde tenemos conectado el potenciómetro (en este caso el A0 o 14), lo configuramos como entrada y lo leemos cíclicamente en el <i>loop()</i>, pero utilizando ahora la función <i>analogRead()</i> en lugar de <i>digitalRead()</i></b>.
 
-Tras subir el código a la placa y abrir la consola serial, comenzaremos a ver una secuencia de las lecturas recibidas del pin A0, y al mover el potenciómetro, esta lectura debe cambiar entre 0 y 1023 (recordar que si deseamos invertir el sentido de incremento del potenciómetro, solo invertimos 5V y GND en sus extremos).
+Tras subir el código a la placa y abrir la consola serial, comenzaremos a ver una secuencia de las lecturas recibidas del pin A0, y al mover el potenciómetro, esta lectura cambiará entre 0 y 1023 (recordar que si deseamos cambiar el sentido de incremento del potenciómetro, solo invertimos 5V y GND en sus extremos).
