@@ -94,3 +94,11 @@ Otro elemento super sencillo pero que siempre debemos tener a mano, un switch de
 <img src="http://www.geekbotelectronics.com/wp-content/uploads/2014/07/dip-switch-8.png" width="200">
 
 El switch tipo DIP se emplea para dotar al circuito de opciones de configuración rápidas, podremos colocar de mayor o menor cantidad de pines, de acuerdo al número de alternativas que necesitemos. Según la posición on / off de cada pin, podremos llegar a una determinada variedad de configuraciones. Al iniciar la ejecución del código, leeremos fácilmente la configuración actual del switch y cargaremos la lógica que corresponda.
+
+<b>Diodo semiconductor</b>
+
+<img src="http://cdn.shopify.com/s/files/1/0409/9041/products/77db2f15edfe3a730220f5e6c104e364_grande.jpeg?v=1407378892" width="200">
+
+El tradicional diodo semiconductor, tal cual lo indica su nombre, solo permite circulación de corriente en un sentido (hacia la marca indicada en uno de sus lados, de ánodo a cátodo). Esta condición permite aprovecharlo como dispositivo de protección para impedir que la corriente circule en sentido no deseado, o también como elemento rectificador, en el caso de los <a href="https://es.wikipedia.org/wiki/Puente_rectificador">puentes de diodos</a>.
+
+En el caso de Arduino, si necesitamos por ejemplo conmutar un circuito que opera con voltaje superior al límite soportado por los pines del microcontrolador, y queremos evitar cualquier sorpresa desagradable con corriente de mayor valor fluyendo hacia la placa Arduino, aplicaremos un diodo de este tipo entre él y el dispositivo de mayor consumo, que nos servirá como seguro.
