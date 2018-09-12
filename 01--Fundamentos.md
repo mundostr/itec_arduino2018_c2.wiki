@@ -82,3 +82,15 @@ El tipo más común es el <i>electrólítico (diseño cilíndrico)</i>, <b>que t
 Al recibir voltaje, durante un breve período, fluirá corriente que se acumulará en sus placas. Si se desconecta luego el voltaje, la carga y tensión asociada se conservarán por un período de tiempo, que dependerá del valor del capacitor. La unidad utilizada es el <i>Faradio</i> (uF = microfarados, pF = picofaradios, nF = nanofaradios). Además de su valor de capacidad, es importante considerar su límite de voltaje, con un cierto margen. Así, si tenemos por ej un circuito operando a 12V, podremos utilizar sin problemas un capacitor de 16V; en cambio si tenemos otro trabajando a 24V y aplicamos un capacitor digamos de 25V, estaremos al límite y lo más conveniente será pasar a uno de igual valor de Faradios pero mayor límite de voltaje (50V por ej).
 
 Permite, por ende, equilibrar los consumos de nuestro circuito, ya que puede cargarse y descargarse de manera instantánea según se requiera.
+
+<b>Switch de encendido</b>
+
+<img src="https://www.shoptronica.com/12993-large_default/micro-interruptor-deslizante-recto-2235-2c-3-posiciones.jpg" width="200">
+
+Otro elemento super sencillo pero que siempre debemos tener a mano, un switch deslizable. Existen de gran variedad de tamaños, todos bajo el mismo concepto de uso, lo aplicaremos en serie en una de las líneas de alimentación, utilizando el punto común central y uno de los extremos, en una posición cerrará el circuito y en la otra quedará abierto, actuando como llave de encendido.
+
+<b>DIP switch</b>
+
+<img src="http://www.geekbotelectronics.com/wp-content/uploads/2014/07/dip-switch-8.png" width="200">
+
+El switch tipo DIP se emplea para dotar al circuito de opciones de configuración rápidas, podremos colocar de mayor o menor cantidad de pines, de acuerdo al número de alternativas que necesitemos. Según la posición on / off de cada pin, podremos llegar a una determinada variedad de configuraciones. Al iniciar la ejecución del código, leeremos fácilmente la configuración actual del switch y cargaremos la lógica que corresponda.
