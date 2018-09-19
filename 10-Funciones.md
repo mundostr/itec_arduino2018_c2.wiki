@@ -51,7 +51,7 @@ Si bien el ejemplo es válido, en primera instancia no parece muy atractivo, hem
 
 <p>&nbsp;</p>
 
-<b>Funciones, argumentos y retorno</b>
+<b>Funciones y argumentos</b>
 
 No estamos limitados solo a encapsular código en funciones, podemos también pasar <i>argumentos</i> a las mismas para que utilicen en el código que contienen, y devolver valores si es necesario. Supongamos que necesitamos imprimir por consola una línea de trazos, pero de longitud variable:
 
@@ -78,3 +78,42 @@ void lineaTrazos(byte longitud) {
 ```
 
 Empleando una función y pasándole un argumento (byte longitud), podemos encapsular y organizar el código, dejando una llamada limpia en los lugares donde necesitamos la línea. Obviamente en cada uno de esos lugares, en vez de repetir el ciclo for, simplemente invocamos a la función y le pasamos el argumento para indicarle de qué longitud queremos la línea.
+
+> Por supuesto no estamos limitados a un solo argumento, podemos indicar la cantidad que necesitemos separados por comas, cada uno de ellos con su tipo de dato correspondiente. Ejemplo: void lineaTrazos(byte longitud, boolean retornoCarro).
+
+<p>&nbsp;</p>
+
+<b>Retorno de valores</b>
+
+Si no indicamos nada, la función ejecutará por defecto su código interno, y el control retornará a la línea de código inmediatamente posterior a la que realizó la llamada, para seguir secuencialmente con lo demás.
+
+Si en cambio deseamos por ejemplo asignar un resultado generado por la función a una variable, podemos hacerlo de manera directa:
+
+```
+void setup() {
+  Serial.begin(38400);
+  int lectura = analogRead(A3);
+
+  Serial.println("Lectura previa: ");
+  Serial.println(calculo(lectura, 3));
+
+  /* Acá ejecutamos más código, inicializamos un sensor por ej. */
+
+  Serial.println("Lectura posterior: ");
+  Serial.println(calculo(lectura, 2));
+}
+
+void loop() {
+}
+
+float calculo(float indice, int coeficiente) {
+  return (PI * indice) / coeficiente;
+}
+```
+
+> Nuevamente, mientras mayor cantidad de veces necesitemos reutilizar los mismos comandos -sea con iguales o distintos argumentos- más útil resultará encapsularlos en una función para limpiar el código principal.
+
+<p>&nbsp;</p>
+
+<b>Alcance (scope) de variables</b>
+
