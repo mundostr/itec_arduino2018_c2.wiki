@@ -117,3 +117,29 @@ float calculo(float indice, int coeficiente) {
 
 <b>Alcance (scope) de variables</b>
 
+Al escribir código Arduino sencillo, declaramos las variables a utilizar al comienzo del programa (fuera de <i>setup()</i> y <i>loop()</i>), con lo cual estas variables son de tipo <i>global</i>, es decir, pueden ser empleadas en cualquier parte del código.
+
+Si bien esta práctica es válida, a medida que el volumen y la complejidad de código crecen, administrar todas las variables globalmente se vuelve un problema, sea de rendimiento en casos puntuales, o lo más habitual, de lectura y depuración de código, ya que todas pueden ser modificadas libremente desde cualquier fracción del programa, lo cual es mucho más propenso a errores y dificulta el rastreo de los mismos.
+
+<b>Al utilizar funciones, podemos declarar variables internamente, y éstas se mantendrán válidas solo dentro del ámbito de la función, es decir, su alcance o scope será el de la propia función en la que fueron declaradas, no existiendo fuera de ellas. Serán por ende variables <i>locales</i></b>. En el caso anterior:
+
+```
+float calculo(float indice, int coeficiente) {
+  float operacion = PI * indice;
+  float final;
+
+  switch(coeficiente) {
+    case 2:
+      final = operacion;
+      break;
+    case 3:
+      final = operacion / coeficiente
+   }
+
+   return final;
+}
+```
+
+Tanto <i>operación</i> como <i>final</i> serán variables locales, si intentamos utilizar o modificar su valor fuera de la función calculo(), se generará un error.
+
+> Atención!: return final, solo retorna el valor de la variable como resultado de la función, para ser asignado a donde corresponda, NO devuelve la variable en sí. En el ejemplo es utilizado directamente en el Serial.println (Serial.println(calculo(lectura, 3));)
