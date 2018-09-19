@@ -238,3 +238,9 @@ En el siguiente enlace, se podrá descargar un cheatsheet imprimible con un resu
 Mayores detalles en la referencia de lenguaje oficial:
 
 <a href="https://www.arduino.cc/reference/en/">https://www.arduino.cc/reference/en/</a>
+
+<p>&nbsp;</p>
+
+<b>Switch case</b>
+
+Completar
