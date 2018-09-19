@@ -51,29 +51,30 @@ Si bien el ejemplo es válido, en primera instancia no parece muy atractivo, hem
 
 <p>&nbsp;</p>
 
-<b>Funciones y argumentos</b>
+<b>Funciones, argumentos y retorno</b>
 
-No estamos limitados solo a encapsular código en funciones, podemos también pasar <i>argumentos</i> a las mismas para que utilicen en el código que contienen. Supongamos que deseamos encender en secuencia 3 leds con intervalo de 2 segs, una y otra vez:
+No estamos limitados solo a encapsular código en funciones, podemos también pasar <i>argumentos</i> a las mismas para que utilicen en el código que contienen, y devolver valores si es necesario. Supongamos que necesitamos imprimir por consola una línea de trazos, pero de longitud variable:
 
 ```
-const byte LED1 = 3;
-const byte LED2 = 4;
-const byte LED3 = 5;
-
 void setup() {
-  pinMode(LED1, OUTPUT);
-  pinMode(LED2, OUTPUT);
-  pinMode(LED3, OUTPUT);
+  Serial.begin(38400);
+  Serial.println("Todo OK");
+  lineaTrazos(20);
 }
 
 void loop() {
-  digitalWrite(LED1, LOW);
-  digitalWrite(LED2, LOW);
-  digitalWrite(LED3, LOW);
+  /* Otras líneas de código que necesitamos ejecutar */
+  lineaTrazos(20);
+  /* Más líneas de código */
+  lineaTrazos(8);
+}
 
-  for (byte x = LED1; x <= LED3; x++) {
-    digitalWrite(x, HIGH);
-    delay(2000);
+void lineaTrazos(byte longitud) {
+  for (byte x = 1; x <= longitud; x++) {
+    Serial.print("-");
   }
+  Serial.println();
 }
 ```
+
+Empleando una función y pasándole un argumento (byte longitud), podemos encapsular y organizar el código, dejando una llamada limpia en los lugares donde necesitamos la línea. Obviamente en cada uno de esos lugares, en vez de repetir el ciclo for, simplemente invocamos a la función y le pasamos el argumento para indicarle de qué longitud queremos la línea.
