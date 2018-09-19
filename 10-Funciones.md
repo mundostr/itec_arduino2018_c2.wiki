@@ -142,4 +142,6 @@ float calculo(float indice, int coeficiente) {
 
 Tanto <i>operación</i> como <i>final</i> serán variables locales, si intentamos utilizar o modificar su valor fuera de la función calculo(), se generará un error.
 
-> Atención!: return final, solo retorna el valor de la variable como resultado de la función, para ser asignado a donde corresponda, NO devuelve la variable en sí. En el ejemplo es utilizado directamente en el Serial.println (Serial.println(calculo(lectura, 3));)
+> Atención!: return final, solo retorna el valor de la variable como resultado de la función, para ser asignado a donde corresponda, NO devuelve la variable en sí. En el ejemplo es utilizado directamente en el Serial.println (Serial.println(calculo(lectura, 3));).
+
+Nuevamente, el alcance de las variables permite una mejor organización y depuración de código a medida que éste crece, no solo en funciones sino también en <i>objetos</i>, como veremos más adelante. En el caso de los <i>objetos</i>, tanto las variables como los propios <i>métodos</i> definidos en sus <i>clases</i> también utilizarán el scope, permitiendo definirlos como <i>públicos</i> o <i>privados</i> según se requiera.
