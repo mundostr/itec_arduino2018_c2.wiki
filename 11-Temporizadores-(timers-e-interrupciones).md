@@ -54,7 +54,7 @@ Si tomamos un ciclo al azar para analizarlo, supongamos a los 10 segundos de ini
 * <i>ahora</i> = 10000
 * <i>tiempoAnterior</i> = 0
 * INTERVALO = 60000
-* Condición if: 10000 - 0 >= 60000: falsa
+* Condición if: 10000 - 0 >= 60000: false
 
 Antes del primer minuto, la condición se evaluará constantemente a falso. Veamos la situación al llegar al primer minuto:
 
