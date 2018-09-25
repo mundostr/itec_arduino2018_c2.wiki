@@ -86,3 +86,39 @@ Otra vez la condición valida como true, se vuelve a ejecutar su código interno
 <p>&nbsp;</p>
 
 <b>millis() mediante librerías</b>
+
+Si no queremos plantear las condiciones de <i>millis()</i> manualmente, podemos aprovechar alguna librería escrita a tal efecto, como elapsedMillis:
+
+```
+#include <elapsedMillis.h>
+
+bool estadoLed = LOW;
+const byte PIN_LED = 13;
+const byte INTERVALO_LED = 100;
+
+elapsedMillis timer01;
+
+void setup() {
+  pinMode(PIN_LED, OUTPUT);
+}
+
+void loop() {
+  if (timer01 >= INTERVALO_LED) {
+    estadoLed = !estadoLed;
+    digitalWrite(PIN_LED, estadoLed);
+    timer01 = 0;
+  }
+}
+```
+
+Al incluir la librería <i>elapsedMillis</i>, se vuelve disponible en nuestro código una clase del mismo nombre, con la cual podemos definir un objeto (línea <i>elapsedMillis timer01;</i>) para controlar los intervalos de tiempo. Una vez disponible el objeto, simplemente lo comparamos con la constante de intervalo que hayamos definido (<i>INTERVALO_LED</i>) para saber cuánto tiempo ha transcurrido, y ejecutamos dentro de la condición el código que necesitemos, sin olvidar resetear a 0 (<i>timer01 = 0;</i>) para comenzar a controlar el próximo intervalo.
+
+De acuerdo al tipo de proyecto y su complejidad, podemos elegir arbitrariamente el manejar un control de tiempo utilizando directamente llamadas a <i>millis()</i> o mediante una librería.
+
+<p>&nbsp;</p>
+
+<b>Ejecución a intervalos con interrupciones programadas</b>
+
+<p>&nbsp;</p>
+
+<b>Ejecución inmediata con interrupciones no programadas</b>
