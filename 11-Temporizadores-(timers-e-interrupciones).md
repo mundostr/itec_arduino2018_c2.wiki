@@ -18,7 +18,7 @@ Con este simple código podemos parpadear infinitamente al led incorporado en el
 
 <p>&nbsp;</p>
 
-<b>millis()</b>
+<b>La opción millis()</b>
 
 <b>Una de las formas de solucionar ésto, es utilizar la función <i>millis()</i>, la cual devuelve el número de milisegundos transcurridos desde que se comenzó a ejecutar el programa actual</b>. Esta función obtiene la información de un timer interno que se incrementa constantemente, hasta llegar a un <i>overflow</i> en aprox. 50 días, comenzando nuevamente desde 0, por ende si en nuestra aplicación necesitamos dejar operando desatendido el micro por más de 50 días, tendremos que contemplar en el código este retorno a 0, para el resto de los casos ese límite será mucho más que suficiente.
 
@@ -82,3 +82,7 @@ Si suponemos que ya estamos en el minuto 2 luego de iniciar el código:
 * Condición if: 120000 - 60000 >= 60000: true
 
 Otra vez la condición valida como true, se vuelve a ejecutar su código interno y <i>tiempoAnterior</i> se actualiza, continuando de esa manera la frecuencia sin problemas.
+
+<p>&nbsp;</p>
+
+<b>millis() mediante librerías</b>
