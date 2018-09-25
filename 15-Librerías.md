@@ -55,8 +55,8 @@ Secuencia:
 
 * Creación de un <i>nuevo objeto de tipo elapsedMillis, llamado timer01</i>.
 
-* Dentro del <i>loop()</i>, uso del objeto timer01 para controlar cuándo ha transcurrido el intervalo de tiempo <i>INTERVALO_LED</i>, y el de la función <i>digitalWrite()</i> para cambiar el estado del led mediante la negación de una variable <i>estadoLed</i>.
+* Dentro del <i>loop()</i>, <i>uso del objeto timer01</i> para controlar cuándo ha transcurrido el intervalo de tiempo <i>INTERVALO_LED</i>, y el de la función <i>digitalWrite()</i> para cambiar el estado del led mediante la negación de una variable <i>estadoLed</i>.
 
-* Reseteo de timer01 a 0 para volver a esperar un nuevo intervalo.
+* <i>Reseteo de timer01 a 0</i> para volver a esperar un nuevo intervalo.
 
 <b>Vemos que de manera muy simple podemos incluir y reaprovechar la funcionalidad de una librería en nuestro código, lo cual lógicamente será de gran utilidad para agilizar y facilitar la escritura de proyectos</b>.
