@@ -1,7 +1,7 @@
 <h1><b>FUNDACION INSTITUTO TECNOLOGICO RAFAELA</b></h1>
 <h2><b>Taller Arduino Adultos 2018</b></h2>
 
-<h3>100- Utilidades</h3>
+<h3>90- Utilidades</h3>
 
 En este apartado iremos listando diversas aplicaciones que serán de gran utilidad para complementar el trabajo con la placa de desarrollo:
 
