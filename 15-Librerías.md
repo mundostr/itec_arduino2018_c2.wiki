@@ -60,3 +60,11 @@ Secuencia:
 * <i>Reseteo de timer01 a 0</i> para volver a esperar un nuevo intervalo.
 
 <b>Vemos que de manera muy simple podemos incluir y reaprovechar la funcionalidad de una librería en nuestro código, lo cual lógicamente será de gran utilidad para agilizar y facilitar la escritura de proyectos</b>.
+
+<p>&nbsp;</p>
+
+<b>Atención!</b>
+
+<b>Si bien es tentador comenzar a incluir gran cantidad de librerías en nuestro código, para encapsular y facilitar el uso de las distintas funcionalidades, debemos tener presente que esto conlleva un consumo extra de recursos de espacio, y muchas veces puede ralentizar también nuestro código, por ende es importante mantener coherencia en este aspecto, no abusando de inclusiones innecesarias</b>.
+
+Más info sobre el tema en <a href="https://aprendiendoarduino.wordpress.com/2016/11/16/librerias-arduino-2/">https://aprendiendoarduino.wordpress.com/2016/11/16/librerias-arduino-2/</a>.
