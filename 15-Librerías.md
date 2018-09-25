@@ -65,6 +65,6 @@ Secuencia:
 
 <b>Atención!</b>
 
-<b>Si bien es tentador comenzar a incluir gran cantidad de librerías en nuestro código, para encapsular y facilitar el uso de las distintas funcionalidades, debemos tener presente que esto conlleva un consumo extra de recursos de espacio, y muchas veces puede ralentizar también nuestro código, por ende es importante mantener coherencia en este aspecto, no abusando de inclusiones innecesarias</b>.
+<b>Si bien es tentador comenzar a incluir gran cantidad de librerías en nuestro código, para encapsular y facilitar el uso de las distintas funcionalidades, debemos tener presente que esto conlleva un consumo extra de recursos de espacio, y muchas veces puede ralentizar también nuestro código, por ende es importante mantener coherencia en este aspecto, no abusando de inclusiones innecesarias que podemos resolver con escritura de código sencillo propio</b>.
 
 Más info sobre el tema en <a href="https://aprendiendoarduino.wordpress.com/2016/11/16/librerias-arduino-2/">https://aprendiendoarduino.wordpress.com/2016/11/16/librerias-arduino-2/</a>.
