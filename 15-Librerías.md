@@ -1,1 +1,22 @@
-Librerías
+<h1><b>FUNDACION INSTITUTO TECNOLOGICO RAFAELA</b></h1>
+<h2><b>Taller Arduino Adultos 2018</b></h2>
+
+<h3>15- Librerías</h3>
+
+Como ocurre en muchos lenguajes, el entorno de Arduino aprovecha la opción de librerías para extender la funcionalidad base del sistema. <b>Una librería no es más que un extracto de código encapsulado en un archivo separado, que puede ser incluido y reutilizado en otros</b>. Puede contener desde simples definiciones de variables e inicializaciones, a declaraciones de funciones, clases y otras.
+
+El propio Arduino IDE contiene un set de librerías preinstaladas listas para utilizar, junto con un gestor que nos permite buscar en repositorios online y agregar cualquier otra librería que podamos necesitar en nuestros proyectos. Si no fuese suficiente, podremos siempre agregar una de manera manual, por ejemplo extrayendo los contenidos desde un repositorio de Github al directorio de librerías de nuestra instalación Arduino. Se puede observar una lista de las librerías standard para Arduinos oficiales en el <a href="https://www.arduino.cc/en/Reference/Libraries">siguiente enlace</a>, por supuesto son solo algunas de las muchas disponibles en toda la comunidad Arduino, a través del manager incluido en el IDE, podremos buscar en los repositorios, o utilizar alternativamente algún servicio de índice de librerías de Arduino, como <a href="https://www.arduinolibraries.info/">https://www.arduinolibraries.info/</a>.
+
+<p>&nbsp;</p>
+
+<b>Incluyendo librerías</b>
+
+La inclusión se realiza de manera muy sencilla, mediante la palabra reservada #include:
+
+```
+#include <nombreLibreria.h>
+```
+
+Mayormente la inclusión utiliza un <i>archivo .h (header o cabecera de C)</i>, el cual a su vez puede incluir otros archivos si lo necesita, pero también puede insertarse directamente un archivo de código .c o .cpp por ejemplo. Al cargar la línea #include, si la librería se encuentra correctamente instalada en el sistema Arduino local, el IDE la identificará y cambiará el color del nombre a naranja, indicando que todo se encuentra listo para su uso; si en cambio la librería no está disponible, el nombre permanecerá en negro, y lógicamente, no funcionará.
+
+> En muchas oportunidades se puede ver la inclusión con esta sintaxis: #include "nombreLibreria.h", es decir, utilizando comillas en lugar de los signos menor/mayor. Si lo hacemos con comillas, el sistema buscará primero la librería en el mismo directorio del sketch, y luego irá a los directorios de librerías de la instalación de Arduino; si en cambio incluimos con los signos < y >, solo buscará en los directorios Arduino.
