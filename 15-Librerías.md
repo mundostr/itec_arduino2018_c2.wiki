@@ -20,3 +20,43 @@ La inclusión se realiza de manera muy sencilla, mediante la palabra reservada #
 Mayormente el include utiliza un <i>archivo .h (header o cabecera de C)</i>, el cual a su vez puede "llamar" internamente a otros archivos si lo necesita, pero también puede insertarse directamente un archivo de código .c o .cpp por ejemplo. Al cargar la línea #include, si la librería se encuentra correctamente instalada en el sistema Arduino local, el IDE la identificará y cambiará el color del nombre a naranja, indicando que todo se encuentra listo para su uso; si en cambio la librería no está disponible, el nombre permanecerá en negro, y lógicamente no funcionará.
 
 > En muchas oportunidades se puede ver la inclusión con esta sintaxis: #include "nombreLibreria.h", es decir, utilizando comillas en lugar de los signos menor/mayor. Si lo hacemos con comillas, el sistema buscará primero la librería en el mismo directorio del sketch, y luego irá a los directorios de librerías de la instalación de Arduino; si en cambio incluimos con los signos < y >, solo buscará en los directorios Arduino. Esta alternativa es útil cuando queremos probar una versión personalizada de una librería que ya tenemos instalada en nuestro sistema.
+
+<p>&nbsp;</p>
+
+<b>Ejemplo de uso</b>
+
+Supongamos que deseamos realizar el clásico ejercicio de parpadeo de led, pero aprovechando el control de tiempo que podemos hacer mediante la función <i>millis()</i>, en lugar de la función restrictiva <i>delay()</i>, y para simplificar la escritura, en lugar de llamar a <i>millis()</i> manualmente, aprovechamos una librería para hacerlo:
+
+```
+#include <elapsedMillis.h>
+
+bool estadoLed = LOW;
+const byte PIN_LED = 13;
+const byte INTERVALO_LED = 100;
+
+elapsedMillis timer01;
+
+void setup() {
+  pinMode(PIN_LED, OUTPUT);
+}
+
+void loop() {
+  if (timer01 >= INTERVALO_LED) {
+    estadoLed = !estadoLed;
+    digitalWrite(PIN_LED, estadoLed);
+    timer01 = 0;
+  }
+}
+```
+
+Secuencia:
+
+* <i>Inclusión de la librería</i> (elapsedMillis en este caso), la cual como mencionamos debe estar previamente instalada en nuestra estructura Arduino, de no estarlo podremos agregarla rápidamente mediante el Gestor.
+
+* Creación de un <i>nuevo objeto de tipo elapsedMillis, llamado timer01</i>.
+
+* Dentro del <i>loop()</i>, uso del objeto timer01 para controlar cuándo ha transcurrido el intervalo de tiempo <i>INTERVALO_LED</i>, y el de la función <i>digitalWrite()</i> para cambiar el estado del led mediante la negación de una variable <i>estadoLed</i>.
+
+* Reseteo de timer01 a 0 para volver a esperar un nuevo intervalo.
+
+<b>Vemos que de manera muy simple podemos incluir y reaprovechar la funcionalidad de una librería en nuestro código, lo cual lógicamente será de gran utilidad para agilizar y facilitar la escritura de proyectos</b>.
