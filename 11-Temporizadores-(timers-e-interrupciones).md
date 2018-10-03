@@ -153,10 +153,4 @@ De acuerdo al tipo de proyecto, complejidad y conveniencia, podemos elegir arbit
 
 <p>&nbsp;</p>
 
-<b>Interrupciones no programadas</b>
-
-Hasta el momento, 
-
-<p>&nbsp;</p>
-
-<b>Interrupciones programadas</b>
+<b>Interrupciones de hardware</b>
