@@ -159,4 +159,41 @@ Hasta el momento nos hemos manejado con tareas periódicas, es decir, ejecutadas
 
 El método es funcional, no tiene nada de malo, sin embargo presenta algunas desventajas cuando lo aplicamos a <i>eventos</i> que no sabemos en qué momento se producirán: un botón de inicio / parada por ej, se puede pulsar de inmediato o no, de cualquier manera con este método estaremos chequeando repetidamente cada 100 ms (este mecanismo de consulta repetida de entradas se suele llamar "poll" en inglés). La desventaja principal es el mayor consumo de procesamiento y energía.
 
-> Aquí surge la opción de <b>interrupciones de hardware</b>, otra variante en microcontroladores para atender justamente a <i>eventos</i> no programados. Las interrupciones hw asocian una función definida por el usuario (ISR = Interruption Service Routine) a un <i>evento</i> de cambio de estado en un pin físico, con prioridad total, es decir, ni bien se sucede el evento, el micro deriva la ejecución al contenido de la función ISR relacionada, y tan pronto ésta termina, retorna al flujo principal, en el lugar exacto donde lo había interrumpido, y continúa desde allí (lógicamente todo esto se sucede en microsegundos).
+<p>&nbsp;</p>
+
+> Aquí surge la opción de <b>interrupciones de hardware</b>, otra variante en microcontroladores para atender justamente a <i>eventos</i> no programados. Las interrupciones hw asocian una función definida por el usuario (ISR = Interrupt Service Routine) a un <i>evento</i> de cambio de estado en un pin físico, con prioridad total, es decir, ni bien se sucede el evento, el micro deriva la ejecución al contenido de la función ISR relacionada, y tan pronto ésta termina, retorna al flujo principal, en el lugar exacto donde lo había interrumpido, y continúa desde allí (lógicamente todo esto se sucede en microsegundos).
+
+<img src="https://cdn-learn.adafruit.com/assets/assets/000/021/334/medium640/components_interrupt.png?1416523011" width="400">
+
+En realidad, internamente el micro de Arduino utiliza de forma constante interrupciones (por ej para la transmisión serie, la comunicación I2C, el manejo de delay() y millis(), o el reseteo de la placa luego de grabar un nuevo código). El uso de ellas en nuestro código no es obligatorio, en especial con programas sencillos, pero se vuelve muy efectivo en programas más avanzados.
+
+Como mencionamos, una <i>interrupción</i> está ligada a un evento de cambio de estado en un pin determinado. <b>Primero debemos conocer, que no todos los pines son utilizables con este método, en el caso del Arduino UNO como el que disponen en el kit, solo los pines digitales 2 y 3 aceptan interrupciones HW</b>.
+
+Por otro lado, una vez que definimos el pin a utilizar, debemos indicar el evento por el cual se "disparará" la interrupción, y la función a ejecutar, veamos entonces cómo escribimos ese código:
+
+```
+const byte PULSADOR = 3; // GND a una pata del pulsador, y de la otra a PIN 3
+
+void setup() {
+  pinMode(PULSADOR, INPUT_PULLUP);
+  attachInterrupt(digitalPinToInterrupt(3), notificar, FALLING);
+}
+
+void loop() {
+}
+
+void notificar() {
+  Serial.println("Pulsador activo");
+}
+```
+
+Vemos varios puntos interesantes:
+
+* la llamada a <i>attachInterrupt</i> para definir la interrupción.
+* el uso de <i>digitalPinToInterrupt</i> para indicar cuál es el pin digital que deseamos utilizar (recordar que no todos los pines manejan interrupciones por HW, se debe verificar con la documentación de la placa específica, cuáles son los disponibles. En el caso del Arduino UNO, SOLO los pines digitales 2 y 3).
+* la indicación de la función <i>notificar()</i>, a la que se derivará la ejecución de código.
+* la indicación del evento que nos interesa monitorear sobre ese pin, en este caso, FALLING.
+
+Vamos a explicar un poco más sobre estos eventos, para entender mejor el funcionamiento: sabemos bien que los pines digitales operan solo con valores binarios (ENCENDIDO o APAGADO, ON u OFF, 1 o 0, HIGH o LOW, etc).
+
+Un detalle muy completo y explicativo de interrupciones, puede encontrarse en este apartado de la web <a href="https://aprendiendoarduino.wordpress.com/2016/11/13/interrupciones/">Aprendiendo Arduino</a>, y también en el <a gref="https://www.arduino.cc/reference/en/language/functions/external-interrupts/attachinterrupt/">Arduino CC oficial</a>.
