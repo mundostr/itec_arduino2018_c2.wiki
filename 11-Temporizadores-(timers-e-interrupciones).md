@@ -154,3 +154,9 @@ De acuerdo al tipo de proyecto, complejidad y conveniencia, podemos elegir arbit
 <p>&nbsp;</p>
 
 <b>Interrupciones de hardware</b>
+
+Hasta el momento nos hemos manejado con tareas periódicas, es decir, ejecutadas a intervalos regulares de tiempo, controlados mediante <i>millis()</i>. Si por ejemplo necesitábamos estar atentos al cambio de estado de un botón, definíamos un intervalo razonable (50 o 100 ms), y chequeábamos cada vez que transcurría ese tiempo, si el estado había cambiado.
+
+El método es funcional, no tiene nada de malo, sin embargo presenta algunas desventajas cuando lo aplicamos a <i>eventos</i> que no sabemos en qué momento se producirán: un botón de inicio / parada por ej, se puede pulsar de inmediato o no, de cualquier manera con este método estaremos chequeando repetidamente cada 100 ms (este mecanismo de consulta repetida de entradas se suele llamar "poll" en inglés). La desventaja principal es el mayor consumo de procesamiento y energía.
+
+> Aquí surge la opción de <b>interrupciones</b>, otra variante en microcontroladores para atender justamente a <i>eventos</i> no programados. Las interrupciones asocian una función definida por el usuario (ISR = Interruption Service Routine) a un <i>evento</i> de cambio de estado en un pin físico, con prioridad total, es decir, ni bien se sucede el evento, el micro deriva la ejecución al contenido de la función ISR relacionada, y ni bien ésta termina, retorna al flujo principal, en el lugar exacto donde lo había interrumpido, y continúa desde allí (lógicamente todo esto se sucede en microsegundos).
