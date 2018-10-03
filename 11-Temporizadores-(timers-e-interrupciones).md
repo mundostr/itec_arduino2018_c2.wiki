@@ -173,6 +173,7 @@ Por otro lado, una vez que definimos el pin a utilizar, debemos indicar el event
 
 ```
 const byte PULSADOR = 3; // GND a una pata del pulsador, y de la otra a PIN 3
+int contador;
 
 void setup() {
   pinMode(PULSADOR, INPUT_PULLUP);
@@ -183,7 +184,7 @@ void loop() {
 }
 
 void notificar() {
-  Serial.println("Pulsador activo");
+  contador++;
 }
 ```
 
@@ -211,6 +212,8 @@ Vamos a explicar un poco más los eventos disponibles para ser capturados en int
 > attachInterrupt(digitalPinToInterrupt(3), notificar, FALLING);
 >
 > se traduce como "habilitar interrupción en el pin digital 3, para ejecutar la función <i>notificar()</i> tan pronto como el estado del pin comience a caer de 1 a 0" (lo que en este caso significa que acabamos de iniciar presión sobre el pulsador, recordar que se utiliza negado por el INPUT_PULLUP).
+
+> <b>Importante!: al diseñar una función ISR, tengamos en mente que la misma debe consumir el menor tiempo de ejecución posible, por lo general lo vamos a utilizar para cambiar de estado a variables booleanas, incrementar contadores y demás, luego en el flujo principal realizaremos otras tareas debido a esos cambios. NO es aconsejable colocar dentro, operaciones que consuman tiempo alto como comunicación serial o I2C por ejemplo, mientras más concisa, mejor. 
 
 <p>&nbsp;</p>
 
