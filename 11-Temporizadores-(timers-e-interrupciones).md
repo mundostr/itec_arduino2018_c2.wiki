@@ -87,6 +87,8 @@ Otra vez la condición valida como true, se vuelve a ejecutar su código interno
 
 <b>millis() mediante librerías</b>
 
+<b>ellapsedMillis</b>
+
 Si no queremos plantear las condiciones de <i>millis()</i> manualmente, podemos aprovechar alguna librería escrita a tal efecto, como elapsedMillis:
 
 ```
@@ -113,12 +115,50 @@ void loop() {
 
 Al incluir la librería <i>elapsedMillis</i>, se vuelve disponible en nuestro código una clase del mismo nombre, con la cual podemos definir un objeto (línea <i>elapsedMillis timer01;</i>) para controlar los intervalos de tiempo. Una vez disponible el objeto, simplemente lo comparamos con la constante de intervalo que hayamos definido (<i>INTERVALO_LED</i>) para saber cuánto tiempo ha transcurrido, y ejecutamos dentro de la condición el código que necesitemos, sin olvidar resetear a 0 (<i>timer01 = 0;</i>) para comenzar a controlar el próximo intervalo.
 
-De acuerdo al tipo de proyecto y su complejidad, podemos elegir arbitrariamente el manejar un control de tiempo utilizando directamente llamadas a <i>millis()</i> o mediante una librería.
+<b>softTimer</b>
+
+Otra librería muy cómoda para manejo de eventos, es softTimer, que puede ser incluida con facilidad desde el gestor del IDE. <b>Atención!: para que opere correctamente, se deberá agregar también la librería pciManager al entorno de trabajo de Arduino</b>.
+
+Con un sencillo código, podemos apreciar la forma práctica de trabajo de la librería, individualizando directamente las tareas por eventos que se ejecutan a través de funciones.
+
+```
+#include <SoftTimer.h>
+
+const byte LED = 13;
+
+void salirPorConsola(Task *tarea) {
+  Serial.println(millis());
+}
+
+void parpadear(Task *tarea) {
+  digitalWrite(LED, !digitalRead(LED));
+}
+
+Task tarea1(3000, salirPorConsola);
+Task tarea2(200, parpadear);
+
+void setup() {
+  Serial.begin(38400);
+  pinMode(LED, OUTPUT);
+  SoftTimer.add(&tarea1);
+  SoftTimer.add(&tarea2);
+}
+```
+
+Podemos ver que la librería nos brinda un objeto <i>Task</i>, mediante el cual creamos todas las tareas que necesitemos, indicando el intervalo de ejecución (en milisegundos), y la función que se debe ejecutar. En el <i>setup()</i> solo activamos las tareas usando el método <i>add</i> y las mismas se efectivizan de inmediato.
+
+<b>Puede verse que en este código no hemos definido la tradicional función <i>loop()</i>, esto NO es un error, en este caso la librería softTimer utiliza su propia redefinición, con lo cual no necesitamos colocar a <i>loop()</i> en nuestro código.</b>.
+
+De acuerdo al tipo de proyecto y su complejidad, podemos elegir arbitrariamente el manejar un control de tiempo utilizando directamente llamadas a <i>millis()</i> o mediante una librería como hemos visto en los ejemplos.
+
+<p>&nbsp;</p>
+
+<b>Interrupciones no programadas</b>
+
+<p>&nbsp;</p>
+
+<b>Interrupciones no programadas</b>
 
 <p>&nbsp;</p>
 
 <b>Ejecución a intervalos con interrupciones programadas</b>
-
-<p>&nbsp;</p>
-
-<b>Ejecución inmediata con interrupciones no programadas</b>
