@@ -119,7 +119,7 @@ Al incluir la librería <i>elapsedMillis</i>, se vuelve disponible en nuestro c�
 
 Otra librería muy cómoda para manejo de eventos, es softTimer, que puede ser incluida con facilidad desde el gestor del IDE. <b>Atención!: para que opere correctamente, se deberá agregar también la librería pciManager al entorno de trabajo de Arduino</b>.
 
-Con un sencillo código, podemos apreciar la forma práctica de trabajo de la librería, individualizando directamente las tareas por eventos que se ejecutan a través de funciones.
+Con un sencillo código, podemos apreciar la forma práctica de trabajo de la librería, individualizando directamente las tareas por eventos que se ejecutan a través de funciones:
 
 ```
 #include <SoftTimer.h>
@@ -145,15 +145,11 @@ void setup() {
 }
 ```
 
-Podemos ver que la librería nos brinda un objeto <i>Task</i>, mediante el cual creamos todas las tareas que necesitemos, indicando el intervalo de ejecución (en milisegundos), y la función que se debe ejecutar. En el <i>setup()</i> solo activamos las tareas usando el método <i>add</i> y las mismas se efectivizan de inmediato.
+Podemos ver que la librería nos brinda un objeto <i>Task</i>, mediante el cual creamos todas las tareas que necesitamos, indicando el intervalo de ejecución (en milisegundos), y la función que se debe ejecutar en cada caso. En el <i>setup()</i> solo activamos las tareas usando el método <i>add</i> y las mismas se efectivizan de inmediato. En el ejemplo el led cambiará de estado cada 200 ms y se imprimirá por consola el valor actual de millis() cada 3000 ms.
 
-<b>Puede verse que en este código no hemos definido la tradicional función <i>loop()</i>, esto NO es un error, en este caso la librería softTimer utiliza su propia redefinición, con lo cual no necesitamos colocar a <i>loop()</i> en nuestro código.</b>.
+<b>Puede verse que en este código no hemos definido la tradicional función <i>loop()</i>, esto NO es un error, en este caso la librería softTimer utiliza su propia redefinición, con lo cual no necesitamos colocar a <i>loop()</i> en nuestro código</b>.
 
-De acuerdo al tipo de proyecto y su complejidad, podemos elegir arbitrariamente el manejar un control de tiempo utilizando directamente llamadas a <i>millis()</i> o mediante una librería como hemos visto en los ejemplos.
-
-<p>&nbsp;</p>
-
-<b>Interrupciones no programadas</b>
+De acuerdo al tipo de proyecto, complejidad y conveniencia, podemos elegir arbitrariamente el manejar un control de tiempo utilizando directamente llamadas a <i>millis()</i> o mediante una librería como hemos visto en los ejemplos.
 
 <p>&nbsp;</p>
 
@@ -161,4 +157,4 @@ De acuerdo al tipo de proyecto y su complejidad, podemos elegir arbitrariamente 
 
 <p>&nbsp;</p>
 
-<b>Ejecución a intervalos con interrupciones programadas</b>
+<b>Interrupciones programadas</b>
