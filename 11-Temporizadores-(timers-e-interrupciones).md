@@ -191,9 +191,27 @@ Vemos varios puntos interesantes:
 
 * la llamada a <i>attachInterrupt</i> para definir la interrupción.
 * el uso de <i>digitalPinToInterrupt</i> para indicar cuál es el pin digital que deseamos utilizar (recordar que no todos los pines manejan interrupciones por HW, se debe verificar con la documentación de la placa específica, cuáles son los disponibles. En el caso del Arduino UNO, SOLO los pines digitales 2 y 3).
-* la indicación de la función <i>notificar()</i>, a la que se derivará la ejecución de código.
-* la indicación del evento que nos interesa monitorear sobre ese pin, en este caso, FALLING.
+* la indicación de la función personalizada a la que se derivará la ejecución de código, en este caso <i>notificar()</i>.
+* la indicación del evento que nos interesa monitorear sobre ese pin, en el ejemplo, FALLING.
 
-Vamos a explicar un poco más sobre estos eventos, para entender mejor el funcionamiento: sabemos bien que los pines digitales operan solo con valores binarios (ENCENDIDO o APAGADO, ON u OFF, 1 o 0, HIGH o LOW, etc).
+Vamos a explicar un poco más los eventos disponibles para ser capturados en interrupciones:
 
-Un detalle muy completo y explicativo de interrupciones, puede encontrarse en este apartado de la web <a href="https://aprendiendoarduino.wordpress.com/2016/11/13/interrupciones/">Aprendiendo Arduino</a>, y también en el <a gref="https://www.arduino.cc/reference/en/language/functions/external-interrupts/attachinterrupt/">Arduino CC oficial</a>.
+* <b>LOW</b>: se disparará tan pronto como el pin entre en un estado bajo (0).
+* <b>CHANGE</b>: se disparará cada vez que el pin cambie de estado (sea de 0 a 1 o de 1 a 0).
+* <b>RISING</b>: se disparará tan pronto como el pin comience a cambiar de 0 a 1.
+* <b>FALLING</b>: se disparará tan pronto como el pin comience a cambiar de 1 a 0.
+
+* <b>HIGH</b>: se disparará tan pronto como el pin entre en un estado alto (1).
+(atención!, el evento HIGH NO puede utilizarse en muchos Arduinos, excepsiones son el Due, el Zero o las placas MKR1000).
+
+<p>&nbsp;</p>
+
+> De esta manera, la línea:
+>
+> attachInterrupt(digitalPinToInterrupt(3), notificar, FALLING);
+>
+> se traduce como "habilitar interrupción en el pin digital 3, para ejecutar la función <i>notificar()</i> tan pronto como el estado del pin comience a caer de 1 a 0" (lo que en este caso significa que acabamos de iniciar presión sobre el pulsador, recordar que se utiliza negado por el INPUT_PULLUP).
+
+<p>&nbsp;</p>
+
+Un detalle muy completo y explicativo de interrupciones, puede encontrarse en este apartado de la web <a href="https://aprendiendoarduino.wordpress.com/2016/11/13/interrupciones/">Aprendiendo Arduino</a>, y también en el <a href="https://www.arduino.cc/reference/en/language/functions/external-interrupts/attachinterrupt/">Arduino CC oficial</a>.
