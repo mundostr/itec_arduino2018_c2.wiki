@@ -23,7 +23,7 @@ Algunos sitios para compra de componentes Arduino, en determinados casos tambié
 
 <b>Exterior</b>
 
-(en varios se pueden aprovechar ofertas habituales sin gasto de envío - free shipping, pero lógicamente en todos pueden o no aplicar los recargos aduaneros y las demoras propias de la situación actual dentro del país).
+En varios se suelen aprovechar ofertas sin gasto de envío (free shipping), pero lógicamente pueden o no aplicar los recargos aduaneros y las demoras propias de la situación actual dentro del país, dependiendo del monto del pedido y el tipo de servicio elegido para el envío).
 
 * <b>Banggood</b>: <a href="https://www.banggood.com/">banggod.com</a>
 * <b>Deale Extreme</b>: <a href="https://www.dx.com/">dx.com</a>
