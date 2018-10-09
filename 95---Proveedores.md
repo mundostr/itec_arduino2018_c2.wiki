@@ -5,7 +5,7 @@
 
 Algunos sitios para compra de componentes Arduino, en determinados casos también de otras líneas para micros y sistemas embedidos:
 
-</p>&nbsp;</p>
+<p>&nbsp;</p>
 
 <b>Argentina</b>
 
@@ -18,3 +18,17 @@ Algunos sitios para compra de componentes Arduino, en determinados casos tambié
 * <b>OpenHacks</b> (Rosario), distribuidor oficial Arduino original: <a href="https://www.openhacks.com/">openhacks.com</a>
 * <b>3D Sur</b> (Rosario): <a href="http://3dsur.com.ar/">3dsur.com.ar</a>
 * <b>TecnoLive USA</b> (Río Cuarto): <a href="http://www.tecnoliveusa.com/">tecnoliveusa.com</a>
+
+<p>&nbsp;</p>
+
+<b>Exterior</b>
+
+(en algunos casos se pueden aprovechar ofertas habituales sin gasto de envío - free shipping, pero lógicamente en todos pueden o no aplicar los recargos aduaneros y las demoras propias de la situación actual dentro del país).
+
+* <b>Banggood</b>: <a href="https://www.banggood.com/">banggod.com</a>
+* <b>Deale Extreme</b>: <a href="https://www.dx.com/">dx.com</a>
+* <b>Ebay</b>: <a href="https://www.ebay.com/">ebay.com</a>
+* <b>Tomtop</b>: <a href="https://www.tomtop.com/">tomtop.com</a>
+* <b>Gearbest</b>: <a href="https://www.gearbest.com/">gearbest.com</a>
+* <b>Amazon</b>: <a href="https://www.amazon.com/">amazon.com</a>
+* <b>Hobbyking</b>: <a href="https://hobbyking.com">hobbyking.com</a>
