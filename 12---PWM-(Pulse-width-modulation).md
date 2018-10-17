@@ -46,3 +46,5 @@ void loop() {
 ````
 
 Vemos que <i>analogWrite()</i>, aplicada a un pin PWM (5 en este caso), genera directamente la señal PWM hacia el led, permitiendo modular su brillo en lugar de solo encenderlo y apagarlo. El empleo de <i>map()</i> simplifica en una sola línea el mapeo del valor recibido de A0 (entre 0 y 1023) al rango 0 a 255 que requiere la salida PWM, siendo 0 equivalente a un pulso continuo de 0v y 255 a un pulso continuo de 5V (o el voltaje que se utilice como referencia). De esa forma, si por ej. analogWrite() se usa con un valor de 128, estaremos definiendo un pulso PWM (o duty cycle) del 50%, es decir, durante cada ciclo, la señal permanecerá la mitad del tiempo encendida, y la mitad apagada.
+
+Podremos variar con rapidez y facilidad ese duty cycle entre 0 y 100 (0 a 255 dentro de la función) y controlar de esa forma la salida. Claramente no es de gran utilidad manejar la intensidad de un led, pero empleando los mismos conceptos manejaremos con gran precisión diferentes tipos de dispositivos, como servos y otros tipos de motores, los que sí resultarán de sumo provecho.
