@@ -48,3 +48,59 @@ void loop() {
 Vemos que <i>analogWrite()</i>, aplicada a un pin PWM (5 en este caso), genera directamente la señal PWM hacia el led, permitiendo modular su brillo en lugar de solo encenderlo y apagarlo. El empleo de <i>map()</i> simplifica en una sola línea el mapeo del valor recibido de A0 (entre 0 y 1023) al rango 0 a 255 que requiere la salida PWM, siendo 0 equivalente a un pulso continuo de 0v y 255 a un pulso continuo de 5V (o el voltaje que se utilice como referencia). De esa forma, si por ej. analogWrite() se usa con un valor de 128, estaremos definiendo un pulso PWM (o duty cycle) del 50%, es decir, durante cada ciclo, la señal permanecerá la mitad del tiempo encendida, y la mitad apagada.
 
 Podremos variar con rapidez y facilidad ese duty cycle entre 0 y 100 (0 a 255 dentro de la función) y controlar de esa forma la salida. Claramente no es de gran utilidad manejar la intensidad de un led, pero empleando los mismos conceptos manejaremos con gran precisión diferentes tipos de dispositivos, como servos y otros tipos de motores, los que sí resultarán de sumo provecho.
+
+Más info de PWM en <a href="https://aprendiendoarduino.wordpress.com/2017/10/22/entradas-y-salidas-analogicas-arduino-pwm/">Aprendiendo Arduino</a>.
+
+<p>&nbsp;</p>
+
+<b>PWM y Servos</b>
+
+<img src="http://www.superrobotica.com/Images/servos1.jpg" width="400">
+
+Tanto en Arduino como en otras plataformas y robótica en general, los servos son elementos muy utilizados. En su gran mayoría se aprovechan servos de Aeromodelismo, si bien existen algunos modelos específicos para robótica. Un servo de este tipo consiste esencialmente de un pequeño motor DC, un tren de engranajes, un circuito controlador y un potenciómetro, todo compactado dentro de una caja única, lo cual le confiere robustez y practicidad.
+
+El potenciómetro se encuentra conectado al engranaje principal del servo (el que porta el brazo), y por lo tanto se mueve solidario a él. El pequeño circuito controlador, utiliza este potenciómetro como encoder, chequeando continuamente su posición para saber si debe girar o detener el motor, y en qué sentido. De esa manera puede tener un control eficiente de la ubicación del brazo del servo dentro del rango de recorrido.
+
+La función esencial de un servo es mover y retener la posición de su brazo dentro de un rango de rotación determinado, en lugar de girar de forma continua como un motor convencional. No obstante existen también servos de rotación continua, que resultan muy prácticos para impulsar robots por ejemplo.
+
+Existe una relación lineal entre el ancho de pulso aplicado y la posición del brazo del servo:
+
+<img src="https://che-charls-electroall.webnode.es/_files/200000192-c5d25c6cd1/pwm%20servo-4.JPG" width="400">
+
+<b>El rango standard de pulso PWM para servos es de 1000 a 2000 us (microsegundos)</b>, es decir, 1 a 2 ms (milisegundos), si bien en la práctica estos límites no son exactos. Variando este pulso, variaremos la ubicación del brazo respecto a su centro, así un pulso de 1000 us (o menos) moverá el brazo completamente a izquierda (0 grados, antihorario); un pulso de 2000 us (o más) lo hará completamente a la derecha (180 grados, horario); uno de 1500 us lo centrará (90 grados), y así linealmente para cualquier valor en el rango.
+
+<p>&nbsp;</p>
+
+<b>Manejando servos con comodidad mediante la librería Servo</b>
+
+Si bien tampoco resulta difícil escribir código PWM de forma manual, es sumamente práctico manejarlo mediante una librería. <b>Servo</b> es la librería standard del entorno Arduino para este fin, normalmente se encuentra incluida en la instalación del Arduino IDE. Para manejar un servo, bastará con un código como el siguiente:
+
+````
+#include <Servo.h>
+
+const byte PIN_SERVO = 9;
+
+Servo motor01;
+
+void setup() {
+  motor01.attach(PIN_SERVO);
+  motor01.write(0);
+  delay(3000);
+  motor01.write(180);
+  delay(3000);
+  motor01.write(90);
+}
+
+void loop() {
+}
+````
+
+Vemos que la librería nos expone un objeto <i>Servo</i> que podemos utilizar para declarar nuestro propio objeto (motor01 en este caso) y mediante él, manejar el servo sin problemas. Relacionamos el pin PWM a utilizar mediante el método <i>attach()</i>, y luego con <i>write()</i> indicamos directamente en grados la posición deseada del brazo.
+
+Si lo deseamos, podemos reemplazar <i>write</i> por <i>writeMicroseconds()</i> y posicionar utilizando el rango original en us (microsegundos). Así, si quisiéramos ubicar el brazo del servo a la mitad de su recorrido, escribiríamos:
+
+``
+motor01.writeMicroseconds(1500);
+``
+
+> Recordar que el rango de 1000 a 2000 us es solo nominal, en la práctica existen diferencias en los extremos, por ende si se requiere un movimiento muy preciso que utilice todo el rango de rotación disponible, se deberán verificar primero estos límites y ajustar el código en consecuencia.
