@@ -103,4 +103,4 @@ Si lo deseamos, podemos reemplazar <i>write</i> por <i>writeMicroseconds()</i> y
 motor01.writeMicroseconds(1500);
 ``
 
-> Recordar que el rango de 1000 a 2000 us es solo nominal, en la práctica existen diferencias en los extremos, por ende si se requiere un movimiento muy preciso que utilice todo el rango de rotación disponible, se deberán verificar primero estos límites y ajustar el código en consecuencia.
+> Recordar que el rango de 1000 a 2000 us es solo nominal, en la práctica existen diferencias en los extremos, por ende si se requiere un movimiento muy preciso que utilice todo el rango físico de rotación, se deberán verificar primero estos límites y ajustar el código en consecuencia.
