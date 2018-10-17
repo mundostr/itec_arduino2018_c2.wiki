@@ -71,6 +71,16 @@ Existe una relación lineal entre el ancho de pulso aplicado y la posición del 
 
 <p>&nbsp;</p>
 
+<b>El standard de conexión</b>
+
+Existe un standard de conexión ampliamente difundido en el ambito de los servos, que respeta el siguiente esquema:
+
+<img src="https://www.mundostreaming.tv/itec/arduino/imgs/arduino_servo.png" width="600">
+
+La gran mayoría de los servos operan con límite de voltaje de 5 o 5.5V, podemos apreciar que el +5 siempre se ubica en el centro de la ficha de conexión (rojo), siendo uno de los extremos GND (marrón o negro) y el otro señal PWM (naranja o blanco). Como mencionamos, esta disposición y codificación de colores se utiliza ampliamente en todo el mundo, y permite conectar los servos con facilidad y a prueba de cortos. Si se invirtieran GND y señal, lógicamente el servo no funcionaría pero tampoco se dañaría su electrónica.
+
+<p>&nbsp;</p>
+
 <b>Manejando servos con comodidad mediante la librería Servo</b>
 
 Si bien tampoco resulta difícil escribir código PWM de forma manual, es sumamente práctico manejarlo mediante una librería. <b>Servo</b> es la librería standard del entorno Arduino para este fin, normalmente se encuentra incluida en la instalación del Arduino IDE. Para manejar un servo, bastará con un código como el siguiente:
