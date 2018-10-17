@@ -79,7 +79,7 @@ Existe un standard de conexión ampliamente difundido en el ambito de los servos
 
 La gran mayoría de los servos operan con límite de voltaje de 5 o 5.5V, podemos apreciar que el +5 siempre se ubica en el centro de la ficha de conexión (rojo), siendo uno de los extremos GND (marrón o negro) y el otro señal PWM (naranja o blanco). Como mencionamos, esta disposición y codificación de colores se utiliza ampliamente en todo el mundo, y permite conectar los servos con facilidad y a prueba de cortos. Si se invirtieran GND y señal, lógicamente el servo no funcionaría pero tampoco se dañaría su electrónica.
 
-> <b>Mucho cuidado!</b>: si bien el rango de operación de 5V permite conectar este tipo de servos de forma directa a un pin Arduino, y el driver integrado protege al microcontrolador de cualquier corriente residual, esto SOLO es recomendable con pequeños servos de bajo consumo (aquellos de 9 grs o similares). Si se requiere utilizar servos de mayor tamaño y torque, utilizar siempre una fuente externa para alimentarlos, conectar únicamente a Arduino el GND compartido y la señal PWM.
+> <b>Mucho cuidado!</b>: si bien el rango de operación de 5V permite conectar este tipo de servos de forma directa a un pin Arduino, y el driver integrado protege al microcontrolador de cualquier corriente residual, esto SOLO es recomendable con pequeños servos de bajo consumo (aquellos de 9 grs o similares). Si se requiere trabajar con servos de mayor tamaño y torque, utilizar siempre una fuente externa para alimentarlos, conectar únicamente a Arduino el GND compartido y la señal PWM.
 
 <p>&nbsp;</p>
 
