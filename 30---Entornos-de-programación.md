@@ -14,3 +14,7 @@ Además, como mencionamos, hay diferentes proyectos orientados a programar de ma
 * <b>Mblock</b> (<a href="http://www.mblock.cc">mblock.cc/</a>): orientado a robótica educativa, con varias aplicaciones que pueden descargarse gratuitamente. Mblock 3 permite programar código Arduino mediante bloques (empleando el motor abierto de Scratch desarrollado por el MIT); Mblock 5 también opera con Scratch y código Arduino, permitiendo además la utilización de Python.
 
 * <b>ArduinoBlocks</b> (<a href="http://www.arduinoblocks.com">arduinoblocks.com</a>): un proyecto interesante desarrollado por españoles, y por ende, con total manejo en castellano. Utiliza también el concepto de bloques, pero trabajando completamente online, con buen soporte para distintos tipos de sensores y accesorios.
+
+* <b>S4A (Scratch for Arduino) (<a href="http://s4a.cat/index_es.html">s4a.cat/</a>)</b>: igualmente para programación por bloques, pero utilizando un firmware tipo firmdata, es decir, requiriendo una conexión constante vía cable al Arduino, lo cual limita algunas utilizaciones pero brinda la comodidad de ver reflejados de forma inmediata los cambios de código en la placa.
+
+<p>Más adelante iremos agregando otras opciones, incluyendo herramientas online para el momento de trabajar con conectividad WiFi (esp8266) u otras.</p>
