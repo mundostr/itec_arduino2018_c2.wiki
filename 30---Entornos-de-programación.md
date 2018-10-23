@@ -17,4 +17,4 @@ Además, como mencionamos, hay diferentes proyectos orientados a programar de ma
 
 * <b>S4A (Scratch for Arduino) (<a href="http://s4a.cat/index_es.html">s4a.cat/</a>)</b>: igualmente para programación por bloques, pero utilizando un firmware tipo firmdata, es decir, requiriendo una conexión constante vía cable al Arduino, lo cual limita algunas utilizaciones pero brinda la comodidad de ver reflejados de forma inmediata los cambios de código en la placa.
 
-<p>Más adelante iremos agregando otras opciones, incluyendo herramientas online para el momento de trabajar con conectividad WiFi (esp8266) u otras.</p>
+<p>Más adelante iremos agregando otras opciones, incluyendo herramientas online para el momento de trabajar con conectividad WiFi (esp8266) y demás.</p>
