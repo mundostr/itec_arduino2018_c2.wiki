@@ -243,4 +243,26 @@ Mayores detalles en la referencia de lenguaje oficial:
 
 <b>Switch case</b>
 
-Completar
+La estructura switch, es otra opción de control de flujo para el programa, permitiendo evaluar diferentes valores de una variable y ejecutar solo el código específico para cada caso.
+
+``
+switch (comando) {
+  case 'iniciar':
+    // Ejecuta código de inicio
+    break;
+  case 'detener':
+    // Ejecuta código de cierre
+    break;
+  case 'pausar':
+    // Ejecuta código de pausa
+    break;
+  default:
+    // Ejecuta código solo si ninguna de las opciones anteriores se verifica
+}
+``
+
+Podemos ver que cada opción del <i>case</i>, cierra con un <i>break</i>, lo cual permite "saltar" directamente al cierre del <i>switch</i> si esa condición se ha verificado, pues en ese caso ninguna de las siguientes se verificará, no tendría sentido seguir evaluando las demás.
+
+También vemos la opción </i>default</i> ubicada al final de la lista. Esta es otra característica cómoda del <i>switch</i> que posibilita ejecutar un código por defecto, es decir, un código que solo se ejecutará si ninguna de las opciones anteriores se verifica.
+
+En el ejemplo, si los comandos permitidos en nuestro sistema son "iniciar", "detener" y "pausar", en el default generemos un aviso de error, sin importar cuál ha sido el comando ingresado, solo nos interesa saber que no ha sido ninguno de los 3 permitidos.
