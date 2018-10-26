@@ -245,7 +245,7 @@ Mayores detalles en la referencia de lenguaje oficial:
 
 La estructura switch, es otra opción de control de flujo para el programa, permitiendo evaluar diferentes valores de una variable y ejecutar solo el código específico para cada caso.
 
-``
+````
 switch (comando) {
   case 'iniciar':
     // Ejecuta código de inicio
@@ -259,7 +259,7 @@ switch (comando) {
   default:
     // Ejecuta código solo si ninguna de las opciones anteriores se verifica
 }
-``
+````
 
 Podemos ver que cada opción del <i>case</i>, cierra con un <i>break</i>, lo cual permite "saltar" directamente al cierre del <i>switch</i> si esa condición se ha verificado, pues en ese caso ninguna de las siguientes se verificará, no tendría sentido seguir evaluando las demás.
 
