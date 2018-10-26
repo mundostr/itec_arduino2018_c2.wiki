@@ -41,6 +41,11 @@ Antes de comenzar a programar nuestro Arduino, debemos entender algunos concepto
 
 Todo sketch Arduino contiene <b>2 bloques ensenciales: setup() y loop()</b>, el código contenido dentro de <b>setup() se ejecutará solo una vez al inicio</b>, y el que se encuentre dentro de <b>loop() se ejecutará indefinidamente</b> mientras el micro permanezca energizado.
 
+Esencialmente utilizaremos sintaxis de C++ para escribir nuestro código, si bien será en un entorno simplificado, orientado a la comodidad de la programación Arduino. El <i>código fuente</i> que escribamos en el IDE, se guardará con extensión <i>.ino</i>, y al momento de ser subido a la placa, pasará por un proceso de análisis sintáctico, luego preprocesamiento, compilación, ensamblaje y linkeo, que terminará generando un archivo binario listo para subir al microcontrolador.
+
+Si se desean mayores detalles sobre la secuencia de compilación, se puede visitar el siguiente enlace:
+<a href="https://www.deviceplus.com/how-tos/arduino-guide/arduino-preprocessor-directives-tutorial/">https://www.deviceplus.com/how-tos/arduino-guide/arduino-preprocessor-directives-tutorial/</a>
+
 <p>&nbsp;</p>
 
 <b>Comenzando con los elementos de código</b>
