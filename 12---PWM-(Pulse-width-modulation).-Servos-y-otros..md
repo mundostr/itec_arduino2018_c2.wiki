@@ -121,7 +121,38 @@ motor01.writeMicroseconds(1500);
 
 <b>Controlando motores DC (corriente continua)</b>
 
-La técnica de PWM se utiliza ampliamente no solo para el control de servos, sino también para motores DC, brushless y otros. Un pequeño motor DC como el incluido en el kit (caja de engranajes amarilla), se puede controlar cómodamente por PWM, agregando tan solo un pequeño transistor de tipo NPN como driver, o bien cualquier driver comercial como el L293 o adaptadores basados en él.
+<b>La técnica de PWM se utiliza ampliamente no solo para el control de servos, sino también para motores DC, brushless y otros</b>. Un pequeño motor DC como el incluido en el kit (caja de engranajes amarilla), se puede manejar cómodamente por PWM, agregando tan solo un transistor de tipo NPN como driver, o bien cualquier driver comercial como el L293 o adaptadores basados en él.
 
-El transistor es una solución muy simple cuando operamos con bajo consumo, permitiendo no solo encender y detener el motor, sino también controlar su régimen, aunque sin poder invertir su sentido de rotación en forma automática. Recordemos que un transitor NPN opera mediante 3 pines: 1 "colector" en el cual se conecta el voltaje de entrada, una "base" que se liga a un pin PWM de Arduino, y un "emisor" cuya salida dependerá del valor PWM indicado en la base. De esta manera podemos aislar fácilmente el consumo del motor y controlar su abastecimiento de corriente con seguridad. Veamos el circuito:
+<b>El transistor es una solución muy simple cuando operamos con bajo consumo, permitiendo no solo encender y detener el motor, sino también controlar su régimen, aunque sin poder invertir su sentido de rotación en forma automática</b>. Recordemos que un transitor NPN opera mediante 3 pines: 1 "colector" en el cual se conecta el voltaje de entrada, una "base" que se liga a un pin PWM de Arduino, y un "emisor" cuya salida dependerá del valor PWM indicado en la base (un transistor PNP utiliza la misma lógica pero con polaridad invertida). De esta manera podemos aislar fácilmente el consumo del motor y controlar su abastecimiento de corriente variando el pulso enviado a la base, dentro de un rango seguro para el pin Arduino. Veamos el circuito:
 
+<img src="https://www.mundostreaming.tv/itec/arduino/imgs/arduino_dc_pwm.png" width="800">
+
+Atención!: la batería de 9V en la imagen, solo representa la fuente de alimentación externa, el motor incluido en el kit NO tolera este voltaje, su límite son 6V, por lo cual se podrá alimentarlo por ejemplo con una salida de 5V desde una fuente conmutada. El diodo que se observa entre el transistor y la batería, es una simple medida de protección para evitar cualquier retroalimentación de corriente desde el bobinado del motor. Un simple código bastará para ponerlo en movimiento:
+
+````
+const byte PIN_MOTOR = 9;
+
+void setup() {
+  pinMode(PIN_MOTOR, OUTPUT);
+}
+
+void loop() {
+  for (byte i = 0; i <= 255; i = i + 5) {
+    analogWrite(PIN_MOTOR, i);
+    delay(100);
+  }
+  
+  delay(3000);
+  
+  for (int i = 255; i >= 0; i = i - 5) {
+    analogWrite(PIN_MOTOR, i);
+    delay(100);
+  }
+  
+  delay(3000);
+}
+````
+
+Recordemos que la función <i>analogWrite</i> aplicada a un pin con soporte PWM, genera automáticamente la señal de pulso necesaria, cuyo ancho podemos variar en un rango de 0 a 255, correspondiendo lógicamente 255 al 100%, es decir, pulso alto durante la totalidad del ciclo.
+
+En el ejemplo procedemos simplemente a acelerar de forma suave el motor hasta el regimen máximo permitido por el voltaje y el circuito utilizado, para luego desacelerar y repetir.
