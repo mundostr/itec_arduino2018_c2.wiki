@@ -116,3 +116,12 @@ motor01.writeMicroseconds(1500);
 ``
 
 > Recordar que el rango de 1000 a 2000 us es solo nominal, en la práctica existen diferencias en los extremos, por ende si se requiere un movimiento muy preciso que utilice todo el rango físico de rotación, se deberán verificar primero estos límites y ajustar el código en consecuencia.
+
+<p>&nbsp;</p>
+
+<b>Controlando motores DC (corriente continua)</b>
+
+La técnica de PWM se utiliza ampliamente no solo para el control de servos, sino también para motores DC, brushless y otros. Un pequeño motor DC como el incluido en el kit (caja de engranajes amarilla), se puede controlar cómodamente por PWM, agregando tan solo un pequeño transistor de tipo NPN como driver, o bien cualquier driver comercial como el L293 o adaptadores basados en él.
+
+El transistor es una solución muy simple cuando operamos con bajo consumo, permitiendo no solo encender y detener el motor, sino también controlar su régimen, aunque sin poder invertir su sentido de rotación en forma automática. Recordemos que un transitor NPN opera mediante 3 pines: 1 "colector" en el cual se conecta el voltaje de entrada, una "base" que se liga a un pin PWM de Arduino, y un "emisor" cuya salida dependerá del valor PWM indicado en la base. De esta manera podemos aislar fácilmente el consumo del motor y controlar su abastecimiento de corriente con seguridad. Veamos el circuito:
+
