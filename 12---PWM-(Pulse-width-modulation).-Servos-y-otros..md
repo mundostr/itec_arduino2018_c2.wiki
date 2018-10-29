@@ -192,11 +192,17 @@ void loop() {
 
 En este ejemplo, mediante <i>analogWrite()</i> enviamos una señal PWM de aprox 50% (128, recordemos que operamos PWM de 0 a 255) al pin de activación, para indicar que el motor deberá girar a mitad de potencia. Asignando el INPUT 1 (pin 6) en bajo y el INPUT 2 (pin 4) en alto, el motor girará en sentido antihorario, invirtiéndolos lógicamente lo hará horario:
 
-LOW + LOW = motor detenido y libre
-LOW + HIGH = giro antihorario
-HIGH + LOW = giro horario
-HIGH + HIGH = motor detenido y energizado
+* LOW + LOW = motor detenido y libre
+* LOW + HIGH = giro antihorario
+* HIGH + LOW = giro horario
+* HIGH + HIGH = motor detenido y energizado
 
 <b>Ahora no solo podemos controlar inicio, parada y regimen, sino también sentido de rotación</b>, pudiendo cambiar cualquiera de estos parámetros en todo momento mediante código. Si necesitáramos otro motor, solo tendríamos que replicar las conexiones en el otro lado del integrado, y si requiriéramos más motores, sumar integrados.
 
-Por supuesto en la práctica resulta siempre más sencillo recurrir directamente a un shield o driver prearmado, que permita manejar la cantidad y potencia de motores requeridos, sea un driver basado en el L293 u otros como el chip L298 por ejemplo.
+<i>Por supuesto en la práctica resulta siempre más sencillo recurrir directamente a un shield o driver prearmado, que permita manejar la cantidad y potencia de motores requeridos, sea un driver basado en el L293 u otros como el chip L298 por ejemplo. Habitualmente estos drivers estarán acompañados además de alguna librería para un código más amigable.</i>.
+
+<p>&nbsp;</p>
+
+<b>Comparativa con servos</b>
+
+> Tanto en robótica como en otro tipo de proyectos que requieran actuadores o motorización para movimiento, ambas opciones son aplicables. La ventaja de los servos respecto a los motores DC standard, radica en una mayor precisión de posicionamiento y el hecho de contar con un driver integrado que posibilita controlar tanto inicio, como parada, sentido de rotación y regimen, mediante un solo pin PWM, a diferencia de las soluciones para DC con L293 por ejemplo, que requieren 3 pines (1 PWM) por motor.
