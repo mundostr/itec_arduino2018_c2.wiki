@@ -9,9 +9,9 @@ En este apartado iremos listando diversas aplicaciones que serán de gran utilid
 
 * <b>TinkerCAD</b>: el sitio tinkercad.com (<a href="http://tinkercad.com/circuits">http://tinkercad.com/circuits</a>) -perteneciente a Autodesk- incluye un generador de circuitos que puede emplearse de manera gratuita, y resulta de mucha comodidad al momento de dar los primeros pasos en la conexión de elementos. El generador opera también con un simulador que permite cargar código Arduino, incluye componentes y ejemplos preconfigurados, pudiendo probarse diferentes opciones con comodidad en la computadora, antes de pasar a las conexiones físicas.
 
-* <b>GrabCad</b>: <a href="https://grabcad.com/">GrabCad.com</a> es una comunidad para profesionales y estudiantes, que comparte diseños 3D de todo tipo, entre ellos muchos aplicables a Arduino como cajas, montajes, soportes e imprimibles de variados proyectos.
+* <b>GrabCad</b>: <a href="https://grabcad.com/">https://grabcad.com/</a> es una comunidad para profesionales y estudiantes, que comparte diseños 3D de todo tipo, entre ellos muchos aplicables a Arduino como cajas, montajes, soportes e imprimibles de variados proyectos.
 
-* <b>Thingiverse</b>: <a href="https://www.thingiverse.com/">Thingiverse.com</a> es otra comunidad muy nutrida, dedicada a compartir proyectos de impresión 3D, entre los cuales podrán encontrar gran variedad de elementos destinados a Arduino.
+* <b>Thingiverse</b>: <a href="https://www.thingiverse.com/">https://www.thingiverse.com/</a> es otra comunidad muy nutrida, dedicada a compartir proyectos de impresión 3D, entre los cuales podrán encontrar gran variedad de elementos destinados a Arduino.
 
 * <b>Fritzing</b>: <a href="http://fritzing.org">http://fritzing.org</a>, es un soft open source para el diseño de placas de circuito impreso (PCB), con una amplia comunidad de soporte que permite no solo trabajar sobre las placas, sino también documentar y compartir los diseños. Si bien no es una aplicación indispensable en un comienzo, resulta muy práctica por su facilidad de uso al momento de diseñar circuitos de producción para proyectos definitivos.
 
