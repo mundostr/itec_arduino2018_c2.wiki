@@ -10,6 +10,7 @@ Algunos sitios para compra de componentes Arduino, en determinados casos tambié
 <b>Argentina</b>
 
 * <b>TodoMicro</b> (BsAs): <a href="https://www.todomicro.com.ar/">todomicro.com.ar</a>
+* <b>E-LABShop</b> (BsAs): <a href="https://e-labshop.com">e-labshop.com</a>
 * <b>PatagoniaTec</b> (BsAs): <a href="https://tienda.patagoniatec.com/">tienda.patagoniatec.com</a>
 * <b>Nubbeo</b> (BsAs): <a href="http://www.nubbeo.com.ar/">nubbeo.com.ar</a>
 * <b>CooperTec</b> (BsAs): <a href="http://www.coopertec.com.ar/">coopertec.com.ar</a>
