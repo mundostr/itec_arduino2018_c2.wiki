@@ -39,3 +39,9 @@ Como alternativa gráfica al monitor, disponemos del plotter serial (<i>Herramie
 <img src="http://mundostreaming.tv/itec/arduino/imgs/arduino_plotter_serie.png" width="800">
 
 La consola serial también puede emplearse como <b>entrada</b> para la carga de configuraciones u opciones, algo que veremos más adelante en el taller. No obstante <b>debemos tener siempre presente que la activación de consola supone una pequeña ralentización en la ejecución del código</b>, razón por la cual debemos aprovecharla mayormente para depuración del funcionamiento de nuestro programa -y solo en casos justificados- como entrada o habilitada continuamente en un código de producción.
+
+<p>&nbsp;</p>
+
+Otros detalles de interés sobre puerto serie:
+
+<b><a href="https://www.luisllamas.es/arduino-puerto-serie/">www.luisllamas.es/arduino-puerto-serie</a></b>
