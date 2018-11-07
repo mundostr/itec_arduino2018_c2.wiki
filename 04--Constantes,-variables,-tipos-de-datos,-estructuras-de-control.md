@@ -283,7 +283,6 @@ Otro mecanismo muy útil en nuestros programas, es la evaluación de constantes 
 
 const byte SENSOR = A0; // equivalente a pin 14 en Arduino UNO
 const float K = 3.64;
-const int MEDIDA = 3240;
 float calculo;
 int lectura;
 
@@ -295,13 +294,22 @@ void loop() {
   lectura = analogRead(SENSOR);
   
   #ifdef AJUSTAR
-    calculo = lectura * k;
+    calculo = lectura * K;
   #else
     calculo = lectura;
   #endif
 }
 ````
 
-Si <i>#define AJUSTAR</i> se encuentra al inicio del código, es decir, si se definió la constante AJUSTAR, en el <i>loop()</i>, luego del <i>analogRead()</i>, solo se compilará <i>calculo = lectura * k</i>; si en cambio la constante no está definida (si comentamos la línea por ejemplo), automáticamente al momento de compilar, ese código será solamente <i>calculo = lectura</i>.
+Si <i>#define AJUSTAR</i> se encuentra al inicio del código, es decir, si se definió la constante AJUSTAR, en el <i>loop()</i>, luego del <i>analogRead()</i>, solo se compilará <i>calculo = lectura * K</i>; si en cambio la constante no está definida (si comentamos la línea por ejemplo), automáticamente al momento de compilar, ese código será solamente <i>calculo = lectura</i>.
 
-Como vemos, se trata de un simple if else al que ya estamos habituados, con la diferencia que dicha evaluación no se realiza en tiempo de ejecución sino de compilación, incluyendo directamente uno u otro código en el binario definitivo.
+Como vemos, se trata de un simple <i>if else</i> al que ya estamos habituados, con la diferencia que dicha evaluación no se realiza en tiempo de ejecución sino de compilación, incluyendo solo uno u otro código en el binario definitivo.
+
+La lista de condicionales para compilación, incluye:
+
+* #if: evalúa una condición.
+* #ifdef: evalúa si una constante se encuentra definida.
+* #ifndef: evalúa si una constante no se encuentra definida.
+* #else: sino habitual.
+* #elif: sino si habitual.
+* #endif: cierre de condición que siempre debemos colocar.
