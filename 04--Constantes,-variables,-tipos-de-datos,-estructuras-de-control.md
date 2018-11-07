@@ -236,6 +236,43 @@ Podemos ver en esta fracción muy simple de código, que según la lectura del s
 
 <p>&nbsp;</p>
 
+<b>Operador ternario</b>
+
+El operador ternario permite expresar una condición mediante una sintaxis alternativa más compacta, lo cual para ciertos casos puede resultar muy cómodo, por ejemplo:
+
+````
+const byte POT = A0;
+bool rangoAlto = false;
+
+void setup() {
+  Serial.begin(38400);
+  pinMode(POT, INPUT);
+}
+
+void loop() {
+  digitalRead(POT) <= 512 ? rangoAlto = false : rangoAlto = true;
+  Serial.println("El rango es alto: " + String(rangoAlto));
+}
+````
+
+La línea que nos interesa es:
+
+````
+digitalRead(POT) <= 512 ? rangoAlto = false : rangoAlto = true;
+````
+
+que es simplemente una expresión compacta de:
+
+````
+if (digitalRead(POT) <= 512) {
+  rangoAlto = false;
+} else {
+  rangoAlto = true;
+}
+````
+
+<p>&nbsp;</p>
+
 En el siguiente enlace, se podrá descargar un cheatsheet imprimible con un resumen de estos operadores y otros conceptos básicos, muy útil para el repaso:
 
 <a href="http://mundostreaming.tv/itec/arduino/cheatsheet_arduino_01.pdf">http://mundostreaming.tv/itec/arduino/cheatsheet_arduino_01.pdf</a>
