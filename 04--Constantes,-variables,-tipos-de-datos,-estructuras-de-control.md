@@ -79,7 +79,7 @@ void loop() {
 }
 ```
 
-En la primer línea utilizamos el método define para definir una constante llamada PIN_LED, con el valor 13.
+En la primer línea utilizamos el método <i>#define</i> para definir una constante llamada PIN_LED, con el valor 13.
 La segunda línea comenzando con doble barra (//) es un comentario, para recordar la manera menos habitual pero ideal técnicamente de definir constantes.
 
 Dentro del setup() (recordar que este código se ejecuta solo una vez al iniciar), utilizamos la función pinMode() para configurar el pin identificado por PIN_LED como salida (aprovechando otra constante predefinida, OUTPUT).
@@ -271,3 +271,37 @@ Podemos ver que cada opción del <i>case</i>, cierra con un <i>break</i>, lo cua
 También vemos la opción </i>default</i> ubicada al final de la lista. Esta es otra característica cómoda del <i>switch</i> que posibilita ejecutar un código por defecto, es decir, un código que solo se ejecutará si ninguna de las opciones anteriores se verifica.
 
 En el ejemplo, si los comandos permitidos en nuestro sistema son "iniciar", "detener" y "pausar", en el default generemos un aviso de error, sin importar cuál ha sido el comando ingresado, solo nos interesa saber que no ha sido ninguno de los 3 permitidos.
+
+<p>&nbsp;</p>
+
+<b>Compilación condicional</b>
+
+Otro mecanismo muy útil en nuestros programas, es la evaluación de constantes previo a la compilación, para determinar si un bloque de código es incluído o no en el binario final. Veamos el siguiente ejemplo:
+
+````
+#define AJUSTAR
+
+const byte SENSOR = A0; // equivalente a pin 14 en Arduino UNO
+const float K = 3.64;
+const int MEDIDA = 3240;
+float calculo;
+int lectura;
+
+void setup() {
+  pinMode(SENSOR, INPUT);
+}
+
+void loop() {
+  lectura = analogRead(SENSOR);
+  
+  #ifdef AJUSTAR
+    calculo = lectura * k;
+  #else
+    calculo = lectura;
+  #endif
+}
+````
+
+Si <i>#define AJUSTAR</i> se encuentra al inicio del código, es decir, si se definió la constante AJUSTAR, en el <i>loop()</i>, luego del <i>analogRead()</i>, solo se compilará <i>calculo = lectura * k</i>; si en cambio la constante no está definida (si comentamos la línea por ejemplo), automáticamente al momento de compilar, ese código será solamente <i>calculo = lectura</i>.
+
+Como vemos, se trata de un simple if else al que ya estamos habituados, con la diferencia que dicha evaluación no se realiza en tiempo de ejecución sino de compilación, incluyendo directamente uno u otro código en el binario definitivo.
