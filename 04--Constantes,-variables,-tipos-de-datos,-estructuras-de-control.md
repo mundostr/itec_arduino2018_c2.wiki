@@ -303,7 +303,7 @@ void loop() {
 
 Si <i>#define AJUSTAR</i> se encuentra al inicio del código, es decir, si se definió la constante AJUSTAR, en el <i>loop()</i>, luego del <i>analogRead()</i>, solo se compilará <i>calculo = lectura * K</i>; si en cambio la constante no está definida (si comentamos la línea por ejemplo), automáticamente al momento de compilar, ese código será solamente <i>calculo = lectura</i>.
 
-Como vemos, se trata de un simple <i>if else</i> al que ya estamos habituados, con la diferencia que dicha evaluación no se realiza en tiempo de ejecución sino de compilación, incluyendo solo uno u otro código en el binario definitivo.
+Como vemos, se trata de un simple <i>if else</i> al que ya estamos habituados, con la diferencia que dicha evaluación no se realiza en tiempo de ejecución sino de compilación, incluyendo solo uno u otro código en el binario definitivo. Esto es algo muy cómodo, que gran cantidad de librerías y otros códigos distribuidos utilizan, para permitir seleccionar un tipo de sensor de una lista de disponibles, o configuraciones similares.
 
 La lista de condicionales para compilación, incluye:
 
