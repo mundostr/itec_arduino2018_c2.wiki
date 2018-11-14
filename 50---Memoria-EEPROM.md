@@ -103,7 +103,7 @@ Siendo los valores guardados de tipo float:
 * Valor 2: inicia en posición 4 de EEPROM (4, 5, 6 y 7).
 * Valor 3: inicia en posición 8 de EEPROM (8, 9, 10 y 11).
 
-> <b>Cuidado!: este código es completamente válido para plataformas Arduino UNO y compatibles, no así para otras variantes como plataformas ESP8266 o ESP32, donde el manejo de EEPROM es algo distinto, como veremos oportunamente</b>.
+> <b>Cuidado!: estos códigos son completamente válidos para plataformas Arduino UNO y compatibles, no así para otras variantes como plataformas ESP8266 o ESP32, donde el manejo de EEPROM es algo distinto, como veremos oportunamente</b>.
 
 <p>&nbsp;</p>
 
