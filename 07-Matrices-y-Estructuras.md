@@ -64,3 +64,33 @@ void setup() {
 void loop() {
 }
 ```
+
+<p>&nbsp;</p>
+
+<b>Recorrer una matriz</b>
+
+Si conocemos la cantidad de items contenidos en la matriz, es muy simple recorrerla y aplicar cualquier código que necesitemos a cada item. Suponiendo que nuestra matriz tiene 8 items, empleamos:
+
+````
+for (byte x = 0; x < 8; x++) {
+  // Ejecutamos el código necesario para cada item de la matriz
+}
+````
+
+Con la consigna <i>x < 8</i>, el ciclo <i>for</i> se ejecutará de 0 a 7 (0, 1, 2, 3, 4, 5, 6 y 7), recorriendo los 8 items.
+
+<p>&nbsp;</p>
+
+<b>La utilidad de sizeof()</b>
+
+Si en cambio deseamos automatizarlo, o si tenemos necesidad de trabajar con matrices de tamaño variable (resultados de logueo de sensores por ejemplo), en las cuales no sabemos la cantidad exacta de items contenidos, podemos calcular el límite de ciclo de esta forma:
+
+````
+const float MATRIZ[] = { 6.5, 3.1, 5.5 };
+
+for (byte x = 0; x < sizeof(MATRIZ) / sizeof(float); x++) {
+  // Ejecutamos el código necesario para cada item de la matriz
+}
+````
+
+<i>sizeof(MATRIZ)</i> nos retorna el tamaño total en <b>bytes</b> de la matriz, mientras que <i>sizeof(float)</i> nos devuelve el tamaño en <b>bytes</b> de un float (es decir, 4), que es el tipo de dato con el cual hemos declarado la matriz. Dividiendo los bytes totales sobre los bytes de cada dato, obtendremos la cantidad de items. En el ejemplo sería 12 / 4 = 3.
