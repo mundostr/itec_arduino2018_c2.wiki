@@ -94,7 +94,7 @@ for (byte x = 0; x < 5; x++) {
 
 recordando que la numeración de índices de matriz comienza por 0, entonces teniendo un contenido de 5 items, el ciclo <i>for</i> con límite <i>x < 5</i> es correcto, ya que ciclará los índices 0, 1, 2, 3 y 4, recorriendo todos los items.
 
-Si deseamos automatizarlo, o si tenemos necesidad de trabajar con matrices de tamaño variable (resultados de logueo de sensores por ejemplo), en las cuales no sabemos la cantidad exacta de items contenido, podemos calcular el límite de ciclo de esta forma:
+Si deseamos automatizarlo, o si tenemos necesidad de trabajar con matrices de tamaño variable (resultados de logueo de sensores por ejemplo), en las cuales no sabemos la cantidad exacta de items contenidos, podemos calcular el límite de ciclo de esta forma:
 
 ````
 const float MATRIZ[] = { 6.5, 3.1, 5.5 };
