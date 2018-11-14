@@ -13,4 +13,6 @@ Los micros de la plataforma Arduino operan con una estructura de memoria del sig
 
 > Atención!: tanto las memorias EEPROM como las FLASH, tienen un número LIMITADO de ESCRITURAS, generalmente de unos 100.000 ciclos. Esto no es para preocuparse ya que en la vida útil normal de cualquier placa de prototipado, es un valor más que suficiente para probar todo lo necesario, solo deberá ponerse cuidado en el caso de las EEPROM, cuando se deseen actualizar datos continuamente, situación que tampoco es la habitual. Para LECTURA no hay inconvenientes.
 
+<p>&nbsp;</p>
+
 Si bien su uso a primera vista no resulta tan claro y cómodo, tampoco es difícil la implementación de código para poder leer o escribir
