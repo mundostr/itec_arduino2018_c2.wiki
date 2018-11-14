@@ -80,9 +80,32 @@ Hemos definido una matriz <i>valores</i>, de tamaño CTD_VALORES (3), ya que aho
 
 Cada valor a guardar, ocupará 4 bytes en EEPROM, por ende al momento de utilizar <i>updateFloat</i>, deberemos ir modificando la dirección donde comenzará a escribir, sumando de a 4 (<i>tipoVar</i>), a efectos de no "superponer" las grabaciones. Para ello aprovechamos una variable adicional <i>inicio</i>, que incrementamos de a 4, así <i>EEPROM.updateFloat(inicio, valores[x]</i>, reposicionará el inicio de grabación cada 4 bytes, como corresponde para un float. Si pasáramos a grabar un <i>int</i> por ejemplo, cambiaríamos <i>tipoVar</i> por 2 para que el código continuara funcionando sin problemas y guardando los datos en espacios de memoria consecutivos.
 
+<b>Lectura</b>
+
+Para la lectura, solo reemplazamos el <i>update()</i> por el <i>read()</i>, el ciclo quedaría:
+
+````
+float lectura;
+const tipoVar = 4;
+const CTD_VALORES = 3;
+
+byte inicio = 0;
+for (byte x = 0; x < CTD_VALORES; x++) {
+  lectura = EEPROM.readFloat(inicio);
+  Serial.println("Valor leído: " + String(lectura));
+  inicio += tipoVar;
+}
+````
+
+Siendo los valores guardados de tipo float:
+
+* Valor 1: inicia en posición 0 (0, 1, 2 y 3).
+* Valor 2: inicia en posición 4 (4, 5, 6 y 7).
+* Valor 3: inicia en posición 8 (8, 9, 10 y 11).
+
 <p>&nbsp;</p>
 
-<b>La utilidad de sizeof()</b>
+<b>La comodidad de sizeof()</b>
 
 Hasta el momento nos hemos manejado con valores fijos en los ciclos que recorren matrices, es decir, si tenemos una matriz con 5 items dentro, y deseamos recorrerla, escribimos:
 
