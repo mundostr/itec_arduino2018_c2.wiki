@@ -99,9 +99,9 @@ for (byte x = 0; x < CTD_VALORES; x++) {
 
 Siendo los valores guardados de tipo float:
 
-* Valor 1: inicia en posición 0 (0, 1, 2 y 3).
-* Valor 2: inicia en posición 4 (4, 5, 6 y 7).
-* Valor 3: inicia en posición 8 (8, 9, 10 y 11).
+* Valor 1: inicia en posición 0 de EEPROM (0, 1, 2 y 3).
+* Valor 2: inicia en posición 4 de EEPROM (4, 5, 6 y 7).
+* Valor 3: inicia en posición 8 de EEPROM (8, 9, 10 y 11).
 
 <p>&nbsp;</p>
 
