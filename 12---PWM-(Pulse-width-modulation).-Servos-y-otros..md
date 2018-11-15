@@ -25,7 +25,7 @@ En nuestro Arduino UNO, podemos fácilmente trabajar con esta técnica usando la
 
 Vayamos ahora con un ejemplo aplicando un simple led, pero que en lugar de encenderse al 100% o apagarse, pueda modular su intensidad de luz, esta modulación dependerá del valor recibido de un potenciómetro.
 
-<img src="https://www.mundostreaming.tv/itec/arduino/imgs/arduino_pot_led.png" width="600">
+<img src="https://www.mundostreaming.tv/itec/arduino/imgs/arduino_pot_led.png?rnd=1035" width="600">
 
 ````
 const byte LED = 5;
