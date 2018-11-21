@@ -3,6 +3,10 @@
 
 <h3>40- Sensores y otros módulos, SPI / I2C</h3>
 
+<img src="https://images-na.ssl-images-amazon.com/images/I/81r%2B5XJkQhL._SY450_.jpg" width="480">
+
+<p>&nbsp;</p>
+
 Actualmente existe una enorme variedad de sensores disponibles para plataforma Arduino, pasando de simples lecturas analógicas de temperatura a otros involucrados en cálculos complejos como los utilizados en IMUs (Inerthial Measurement Units), es decir, acelerómetros, giróscopos y magnetómetros.
 
 No obstante, la catalogación se puede simplificar a 4 grandes grupos, según el proceso de conexión y lectura:
