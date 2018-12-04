@@ -7,6 +7,10 @@
 
 El kit para este curso contiene un clon <b>Arduino UNO CH340</b>, el cual es <b>totalmente compatible con el Arduino UNO original</b>, pero utilizando un chip UART diferente (precisamente el CH340), y el microcontrolador Atmega328P en su presentación TQFP, en lugar de la DIP.
 
+Como complemento orientativo, se adjunta una comparativa de características entre las distintas versiones de placas Arduino originales:
+
+> <a href="http://robots-argentina.com.ar/didactica/comparacion-entre-placas-arduino/" target="_blank"><b>Ver comparativa de modelos</b></a>
+
 <b>Para un correcto funcionamiento, esta placa requiere la instalación previa de un driver</b>, el cual puede descargarse gratuitamente desde su página oficial, tanto para Linux como Windows y Mac:
 
 <a href="http://www.wch.cn/download/CH341SER_EXE.html">http://www.wch.cn/download/CH341SER_EXE.html</a>
