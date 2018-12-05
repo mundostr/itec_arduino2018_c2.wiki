@@ -1,7 +1,7 @@
 <h1><b>FUNDACION INSTITUTO TECNOLOGICO RAFAELA</b></h1>
 <h2><b>Taller Arduino Adultos 2018</b></h2>
 
-<h3>12- PWM (Pulse width modulation). Servos y otros.</h3>
+<h3>12- PWM (Pulse width modulation). Servos y otros motores.</h3>
 
 <p>&nbsp;</p>
 
@@ -206,3 +206,23 @@ En este ejemplo, mediante <i>analogWrite()</i> enviamos una señal PWM de aprox 
 <b>Comparativa con servos</b>
 
 > Tanto en robótica como en otro tipo de proyectos que requieran actuadores o motorización para movimiento, ambas opciones son aplicables. La ventaja de los servos respecto a los motores DC standard, radica en una mayor precisión de posicionamiento y el hecho de contar con un driver integrado que posibilita controlar tanto inicio, como parada, sentido de rotación y regimen, mediante un solo pin PWM, a diferencia de las soluciones para DC con L293 por ejemplo, que requieren 3 pines (1 PWM) por motor.
+
+<p>&nbsp;</p>
+
+<b>Otros drivers para motores DC y PAP (paso a paso)</b>
+
+Además del característico L293 que hemos utilizado como base para los ejercicios con motores DC en el taller (sea conectándolo manualmente o aprovechándolo a través de un shiled), y la prueba directa que hemos hecho con el servo, podemos aplicar otros drivers como los siguientes:
+
+* <b>DRV8835</b>: puede controlar 2 motores DC, hasta 12v y 1.2A por canal.
+
+* <b>PCA9685</b>: se trata de una placa I2C que mediante los 2 pines de control, permite manejar hasta 16 salidas PWM con resolución de 12 bit. Muy útil cuando queremos organizar la conexión de varios servos en un proyecto.
+
+* <b>A397 (EasyDriver)</b>: otro driver muy conocido para motores PAP de 7 a 30V y unos 750 mA por fase.
+
+* <b>A4988</b>: driver muy popular para impresoras 3D, que obviamente se puede aplicar a otros proyectos. Permite controlar un motor PAP bipolar de 8 a 35V y hasta 2A por fase.
+
+* <b>L9110S</b>: un doble puente H para controlar 2 motores DC de 2.5 a 12V y hasta 800 mA por fase.
+
+* <b>HG7881</b>: driver basado en el integrado L9110, que permite manejar 4 motores DC, una alternativa compacta para pequeños robots.
+
+* <b>L298N</b>: otro módulo doble puente H, muy popular, que permite manejar 2 motores DC o un motor PAP bipolar de 5 a 35V y hasta 2A por salida.
