@@ -21,7 +21,7 @@ Algunos sitios para compra de componentes Arduino, en determinados casos tambié
 * <b>3D Sur</b> (Rosario): <a href="http://3dsur.com.ar/">3dsur.com.ar</a>
 * <b>TecnoLive USA</b> (Río Cuarto): <a href="http://www.tecnoliveusa.com/">tecnoliveusa.com</a>
 <br><br>
-* <b>Electron Hard</b> (BsAs): <a href="http://electronhard.com.ar/">electronhard.com.ar</a>
+* <b>Electron Hard</b> (BsAs): <a href="http://electronhard.com.ar/">electronhard.com.ar</a> (componentes electrónicos de reemplazo)
 
 <p>&nbsp;</p>
 
