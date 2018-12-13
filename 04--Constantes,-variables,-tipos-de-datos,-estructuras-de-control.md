@@ -145,17 +145,17 @@ Modificando el código previo, incorporamos la definición de una variable enter
 
 Al definir variables, funciones y métodos, debemos declarar siempre el tipo de dato al cual hacemos referencia. Entre los más utilizados podemos listar:
 
-* void: vacío, lo empleamos en funciones que no deben retornar ningún valor
-* boolean: true o false
-* char: caracter
-* byte: entero de 0 a 255 (equivale a uint8_t de C)
-* word: entero de 0 a 65535 (equivale a uint16_t de C)
-* int: entero de -32768 a 32767 (equivale a short, int16_t de C)
-* long: de -2147483648 a 2147483647 (equivale a int32_t de C)
-* unsigned long: de 0 to 4,294,967,295 (equivale a uint32_t de C) 
-* float: decimal de 32 bit (7 dígitos decimales de precisión)
-* double: decimal de 64 bit (15 dígitos decimales de precisión)
-* String: cadena de caracteres
+* <b>void</b>: vacío, lo empleamos en funciones que no deben retornar ningún valor
+* <b>boolean</b>: true o false
+* <b>char</b>: caracter
+* <b>byte</b>: entero de 0 a 255 (equivale a <b>uint8_t</b> de C)
+* <b>word</b>: entero de 0 a 65535 (equivale a <b>uint16_t</b> de C)
+* <b>int</b>: entero de -32768 a 32767 (equivale a <b>short</b>, <b>int16_t</b> de C)
+* <b>long</b>: de -2147483648 a 2147483647 (equivale a <b>int32_t</b> de C)
+* <b>unsigned long</b>: de 0 to 4,294,967,295 (equivale a <b>uint32_t</b> de C) 
+* <b>float</b>: decimal de 32 bit (7 dígitos decimales de precisión)
+* <b>double</b>: decimal de 64 bit (15 dígitos decimales de precisión)
+* <b>String</b>: cadena de caracteres
 
 <i>Modificador <b>unsigned</b></i>: como vemos, hay tipos de datos que solo permiten operar con valores positivos, y otros que lo hacen tanto con positivos como negativos (int, long, float, double). Puede suceder que necesitemos definir una variable de tipo <i>long</i> por ejemplo, ya que almacenaremos un indicador de tiempo transcurrido que puede tornarse muy grande, pero como sabemos el tiempo nunca asumirá un valor negativo; en este caso agregaremos delante de <i>long</i> el modificador <i>unsigned</i>, para indicarle al compilador que solo estaremos haciendo uso del rango positivo en el que opera ese tipo de dato, de esta forma evitaremos reservar sin necesidad, bloques de memoria para el rango negativo que jamás estaremos utilizando.
 
