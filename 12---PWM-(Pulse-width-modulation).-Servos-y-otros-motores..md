@@ -61,7 +61,9 @@ Tanto en Arduino como en otras plataformas y robótica en general, los servos so
 
 El potenciómetro se encuentra conectado al engranaje principal del servo (el que porta el brazo), y por lo tanto se mueve solidario a él. El pequeño circuito controlador, utiliza este potenciómetro como encoder, chequeando continuamente su posición para saber si debe girar o detener el motor, y en qué sentido. De esa manera puede tener un control eficiente de la ubicación del brazo del servo dentro del rango de recorrido.
 
-La función esencial de un servo es mover y retener la posición de su brazo dentro de un rango de rotación determinado, en lugar de girar de forma continua como un motor convencional. No obstante existen también servos de rotación continua, que resultan muy prácticos para impulsar robots por ejemplo.
+La función esencial de un servo es mover y retener la posición de su brazo dentro de un rango de rotación determinado, en lugar de girar de forma continua como un motor convencional. Este rango habitual es de <b>180 grados</b>, la gran mayoría de los servos comerciales se encuentran en esta categoría. No obstante existen también <i>servos de giro múltiple</i> donde el eje es capaz de rotar 2 o 3 vueltas entre topes, y <i>servos de rotación continua</i> que giran de forma permanente, resultando muy prácticos para impulsar robots por ejemplo. En este enlace pueden ver una breve descripción sobre el tema y la forma de convertir cualquier servo standard en rotación continua, mediante el método de fijado o reemplazo del potenciómetro:
+
+<a href="http://www.ardumania.es/trucar-servo-a-rotacion-continua/">http://www.ardumania.es/trucar-servo-a-rotacion-continua/</a>
 
 Existe una relación lineal entre el ancho de pulso aplicado y la posición del brazo del servo:
 
