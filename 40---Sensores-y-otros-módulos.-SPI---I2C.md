@@ -1,7 +1,7 @@
 <h1><b>FUNDACION INSTITUTO TECNOLOGICO RAFAELA</b></h1>
 <h2><b>Taller Arduino Adultos 2018</b></h2>
 
-<h3>40- Sensores y otros módulos, SPI / I2C</h3>
+<h3>40- Sensores y otros módulos. SPI / I2C</h3>
 
 <img src="https://images-na.ssl-images-amazon.com/images/I/81r%2B5XJkQhL._SY450_.jpg" width="480">
 
