@@ -22,7 +22,7 @@ Algunos sitios para compra de componentes Arduino, en determinados casos tambié
 * <b>TecnoLive USA</b> (Río Cuarto): <a href="http://www.tecnoliveusa.com/">tecnoliveusa.com</a>
 <br><br>
 * <b>Electron Hard</b> (BsAs): <a href="http://electronhard.com.ar/">electronhard.com.ar</a> (componentes electrónicos de reemplazo)
-<b>Semak (BsAs)</b>: <a href="https://www.semak.com.ar/">semak.com.ar</a>
+* <b>Semak (BsAs)</b>: <a href="https://www.semak.com.ar/">semak.com.ar</a>
 
 <p>&nbsp;</p>
 
