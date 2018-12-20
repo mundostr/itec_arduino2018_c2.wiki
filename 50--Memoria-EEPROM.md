@@ -1,7 +1,7 @@
 # **FUNDACION INSTITUTO TECNOLOGICO RAFAELA**
 ## **Taller Arduino Adultos 2018**
 
-### Memoria EEPROM
+### 50 - Memoria EEPROM
 
 Los micros de la plataforma Arduino operan con una estructura de memoria del siguiente tipo:
 
