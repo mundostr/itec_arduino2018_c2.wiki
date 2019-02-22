@@ -18,6 +18,7 @@ Algunos sitios para compra de componentes Arduino, en determinados casos tambié
 * <b>Prototipos DIY</b> (BsAs): <a href="https://www.prototiposdiy.com.ar/">prototiposdiy.com.ar</a>
 * <b>NeoTrends</b> (BsAs): <a href="https://www.neotrends.com.ar">neotrends.com.ar</a>
 * <b>Monarca</b> (BsAs): <a href="https://monarcaelectronica.com.ar">monarcaelectronica.com.ar</a>
+* <b>IcuTech</b> (BsAs): <a href="https://icutech.webnode.com/">icutech.webnode.com</a>
 * <b>TiendaVirtual</b> (Córdoba), <a href="https://www.tiendavirtual.com" target="_blank">tiendavirtual.com</a>
 * <b>OpenHacks</b> (Rosario), distribuidor oficial Arduino original: <a href="https://www.openhacks.com/">openhacks.com</a>
 * <b>3D Sur</b> (Rosario): <a href="http://3dsur.com.ar/">3dsur.com.ar</a>
