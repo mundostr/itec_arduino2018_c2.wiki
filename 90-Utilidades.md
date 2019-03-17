@@ -19,7 +19,9 @@ En este apartado iremos listando diversas aplicaciones que serán de gran utilid
 
 * <b>JLPcb</b>: <a href="https://www.jlcpcb.com">https://www.jlcpcb.com</a>, es un proveedor chino de placas de circuito impreso (PCB) profesionales. Desde su página oficial se puede cargar fácilmente el archivo <a href="https://es.wikipedia.org/wiki/Gerber_(formato_de_archivo)">Gerber</a> correspondiente al diseño de nuestra placa, elegir con toda comodidad diferentes opciones como cantidad de capas, color de pcb, espesor de pistas, etc, y solicitar la producción, incluso en pequeñas cantidades de hasta 5 unidades. El costo es realmente accesible y la calidad de los pcb, excelente.
 
-* <b>Calculadora de resistencias</b>: <a href="https://es.rs-online.com/web/generalDisplay.html?id=infozone/calculators&file=4band">calculadora de resistencias</a> es una de las muchas páginas disponibles para cálculo de resistencias de carbón (las más comunes). Podemos obtener el valor ingresando su codificación de colores, o viceversa.
+* <b>Calculadora de resistencias</b>: <a href="https://www.inventable.eu/paginas/ResCalculatorSp/ResCalculatorSp.html">calculadora de resistencias</a> es una de las muchas páginas disponibles para cálculo de resistencias de carbón (las más comunes). Podemos obtener el valor ingresando su codificación de colores, o viceversa.
+
+* <b>Calculadora de resistencias para leds</b>: <a href="https://www.inventable.eu/paginas/LedResCalculatorSp/LedResCalculatorSp.html">calculadora de resistencias para leds</a>
 
 * <b>Calculadora de resistencias SMD</b>: <a href="https://www.inventable.eu/paginas/SmdResCalculator/SmdResCalculator.html" target="_blank">calculadora de resistencias SMD</a> es una utilidad equivalente, pero empleada en el cálculo de resistencias de superficie (SMD), las cuales utilizan diferentes codificaciones numéricas en lugar de colores. <a href="https://www.inventable.eu/2014/07/05/como_se_leen_las_resistencias_smd/">Cómo leer la codificación numérica de resistencias SMD</a>
 
