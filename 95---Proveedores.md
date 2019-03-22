@@ -25,6 +25,7 @@ Algunos sitios para compra de componentes Arduino, en determinados casos tambié
 * <b>TecnoLive USA</b> (Río Cuarto): <a href="http://www.tecnoliveusa.com/">tecnoliveusa.com</a>
 <br><br>
 * <b>Electron Hard</b> (BsAs): <a href="http://electronhard.com.ar/">electronhard.com.ar</a> (componentes electrónicos de reemplazo)
+* <b>Dicomse</b> (BsAs): <a href="https://www.dicomse.com.ar/">dicomse.com.ar</a> (componentes electrónicos de reemplazo)
 * <b>Semak (BsAs)</b>: <a href="https://www.semak.com.ar/">semak.com.ar</a>
 * <b>AdiChip (Campana, BsAs)</b>: <a href="http://www.adichip.net">adichip.net</a>
 * <b>Ityt (Mendoza)</b>: <a href="http://tienda.ityt.com.ar/">ityt.com.ar</a>
