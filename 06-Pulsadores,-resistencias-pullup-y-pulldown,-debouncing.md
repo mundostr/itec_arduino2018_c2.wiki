@@ -7,7 +7,7 @@
 
 <b>Pulsadores</b>
 
-<img src="https://www.picuino.com/_images/img-0095-c.jpg" width="500">
+<img src="https://www.sensorae.com/2439-large_default/kit-12-x-pulsadores-3x4-3x6-4x4-3x6-6x6mm-micro-interruptor-smd-pcb-push-button.jpg" width="500">
 
 Otro elemento muy habitual en la mayoría de los circuitos, es el <b>pulsador</b>, ya sea para realizar un <b>reset, iniciar o finalizar una ejecución, como selector de opciones y otras</b>. Existen diferentes tipos de pulsadores, los de la foto superior son muy tradicionales, con 4 pines de sujeción. Más allá de tener 4 extremos, internamente éstos están conectados de a pares, es decir que <b>la secuencia se resume a conectar uno de los lados a voltaje o tierra según se desee, y el otro al pin digital de Arduino que se emplee como entrada</b>.
 
